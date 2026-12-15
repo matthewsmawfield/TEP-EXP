@@ -6,8 +6,8 @@
 ![TEP-EXP: Precision Tests of General Relativity](site/public/image.webp)
 
 **Author:** Matthew Lukin Smawfield  
-**Version:** v0.9 (Istanbul)  
-**First published:** 31 December 2025 · **Last updated:** 17 October 2026
+**Version:** v0.10 (Istanbul)  
+**First published:** 31 December 2025 · **Last updated:** 15 December 2026
 **Status:** Preprint  
 **DOI:** [10.5281/zenodo.18109760](https://doi.org/10.5281/zenodo.18109760)
 **Website:** [https://mlsmawfield.com/tep/exp/](https://mlsmawfield.com/tep/exp/)
@@ -19,9 +19,13 @@
 
 Most high-precision tests of general relativity constrain reciprocity-even, largely local observables within single-metric frameworks. This leaves open a specific underdetermination between General Relativity (GR) and a class of two-metric disformal scalar-tensor modifications, exemplified here by the Temporal Equivalence Principle (TEP).
 
-This paper formalizes a measurement taxonomy distinguishing gauge-invariant from convention-dependent observables and identifies six recurring scope limitations in the experimental canon: (1) two-way measurement dominance; (2) local/global conflation; (3) model-dependent calibration; (4) single-path multi-messenger constraints on differential propagation that do not directly test common-mode conformal clock-sector structure; (5) theory-laden data reduction; and (6) proximity-regime screening underdetermination in the tested configuration, whereby tests performed in high-acceleration environments probe only the screened regime where incremental field gradients are continuously suppressed, leaving the active-shear low-acceleration regime unexplored. These characteristics do not diminish the experimental achievements but indicate that, in many cases, the tests primarily constrain parameter space within assumed frameworks rather than systematically discriminating between alternatives.
+This paper formalizes a measurement taxonomy distinguishing gauge-invariant from convention-dependent observables and identifies six recurring scope limitations in the experimental canon: (1) two-way measurement dominance; (2) local/global conflation; (3) model-dependent calibration; (4) single-path multi-messenger constraints on differential propagation that do not directly test common-mode conformal clock-sector structure; (5) theory-laden data reduction; and (6) proximity-regime screening underdetermination in the tested configuration, whereby tests performed in high-acceleration environments probe only the screened regime where incremental field gradients are continuously suppressed, leaving the active-shear low-acceleration regime unexplored.
 
-Discriminating observables—specifically loop asymmetries, spatial correlations, and proximity-regime screening transitions—are proposed, together with experimental configurations capable of resolving the underdetermination. These include large-area triangle holonomy tests (targeting residual synchronization holonomy $H_{\rm resid}$), interplanetary closed-loop timing, altitude-varying optical clock networks to map continuous geometric screening, and matter-wave interferometry.
+These characteristics do not diminish the experimental achievements but indicate that, in many cases, the tests primarily constrain parameter space within assumed frameworks rather than systematically discriminating between alternatives.
+
+Discriminating observables—specifically loop asymmetries, spatial correlations, and proximity-regime screening transitions—are proposed, together with experimental configurations capable of resolving the underdetermination. Under Paper 0's unified local covariant $\sigma = 1$ Causal Area Reciprocity closure (which enforces exact Tolman-charge equality for compact stars so binary-pulsar dipole and triple-system Strong Equivalence Principle bounds pass by $54.7\times$ to $9.15\times 10⁹\times$) and kinetically dressed chronometric disformal normalization anchored to the derived cosmic-drift scale $\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91\ \mathrm{meV}$ ($Z(\xi) = 1 + k\sqrt{\xi} + 2\xi$), the canonical unit coefficient $B_0 = +1$ clears Cassini solar conjunction ($B_0 \le 18.1$ Shapiro, $B_0 \le 498.3$ Doppler) and GW170817 ($B_0 \le 2.76$ Solar-circle, $B_0 \le 86.6$ halo path) while defining a conditional $Z$-dressed Earth–satellite closed-loop synchronization holonomy $|H_{\rm resid}| = 2.54\times 10^{-20}\ \mathrm{s}$ on the 2,000 km / $60^\circ$ reference loop ($1.27\times 10^{-20}\ \mathrm{s}$ single-orientation; algebraic-depth-proxy diagnostic $7.32\times 10^{-20}\ \mathrm{s}$) and $|H_{\rm resid}| = 1.13\times 10^{-20}$ to $9.80\times 10^{-20}\ \mathrm{s}$ ($4.13\times 10^{-20}$ to $3.38\times 10^{-19}$ fractional) across the proposed 20,000 km MEO $1{,}000\text{--}3{,}000\ \mathrm{km}$ triangles (versus $|H_{\rm resid}| \le 3.39\times 10^{-18}$ to $2.99\times 10^{-17}\ \mathrm{s}$ under the undressed Cassini ceiling).
+
+Paper 16 separately reports a locally repaired, single-sightline phase-closure detection after artifact exclusion; it does not claim continuous nanosecond proper-time circulation, exact $\pi$ quantization, or multi-sightline replication, and its injection-calibrated transfer efficiency and independent replication remain open. Direction-reversed $\mathrm{CW} - \mathrm{CCW}$ MEO triangle holonomy tests at $10^{-18}\text{--}10^{-20}$ fractional precision directly probe this canonical kinetically dressed regime alongside interplanetary closed-loop timing, altitude-varying optical clock networks, and matter-wave interferometry.
 
 Keywords: general relativity, experimental tests, underdetermination, synchronization, GPS, gravitational redshift, Shapiro delay, multi-messenger astronomy
 
@@ -96,7 +100,7 @@ TEP-EXP/
 │   ├── public/                     # Static assets
 │   └── figures/                    # Generated plots
 ├── manuscripts/                    # Related manuscripts (PDF)
-├── A9-TEP-EXP-v0.9-Istanbul.md      # Generated manuscript (built from site/components)
+├── A9-TEP-EXP-v0.10-Istanbul.md      # Generated manuscript (built from site/components)
 └── VERSION.json                    # Version metadata
 ```
 
@@ -108,7 +112,7 @@ npm install
 npm run build
 ```
 
-The built site will be in `site/dist/`. The build also regenerates `A9-TEP-EXP-v0.9-Istanbul.md` at the repository root.
+The built site will be in `site/dist/`. The build also regenerates `A9-TEP-EXP-v0.10-Istanbul.md` at the repository root.
 
 ## Citation
 
@@ -119,7 +123,7 @@ The built site will be in `site/dist/`. The build also regenerates `A9-TEP-EXP-v
   year         = {2025},
   doi          = {10.5281/zenodo.18109760},
   url          = {https://doi.org/10.5281/zenodo.18109760},
-  note         = {Preprint, Version v0.9 (Istanbul)}
+  note         = {Preprint, Version 0.10 (Istanbul)}
 }
 ```
 

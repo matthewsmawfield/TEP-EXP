@@ -86,10 +86,10 @@
         global spacetime structure.
     </p>
     <p>
-        Optical clock metrology also includes long-baseline comparisons (for example via phase-stabilized fiber links) used for relativistic geodesy and time-scale realization. These experiments extend the baseline, but they still primarily target reciprocity-even observables such as frequency ratios and potential differences, and they typically rely on link designs and models that suppress non-reciprocal path terms.
+        Optical clock metrology also includes long-baseline comparisons (for example via phase-stabilized optical fiber links) used for relativistic geodesy and time-scale realization. These experiments must be carefully distinguished from closed-loop holonomy tests. Active two-way Doppler noise cancellation suppresses first-order propagation-path noise and reciprocity-odd link perturbations, but it does <em>not</em> cancel endpoint proper-frequency differences between spatially separated clocks: the exact-one-form identity $\oint_C d\ln A = 0$ applies strictly to synchronization transport around a closed loop returning to its starting point, whereas an open-path frequency comparison between remote laboratories retains endpoint conformal rate ratios $\nu_2/\nu_1 = A(\phi_2)/A(\phi_1)$ just as relativistic geodesy retains gravitational potential differences (Paper 0, §2.2–2.3).
     </p>
     <p>
-        As a result, even when baselines extend to regional or continental scales, the dominant observable remains a redshift-type comparison rather than a direction-reversing closed-loop residual holonomy H<sub>resid</sub> or a deliberately constructed spatial correlation statistic.
+        Open-path continental fiber links therefore probe the conformal clock-rate amplitude and spatial-covariance sector directly, while remaining structurally blind to closed-loop synchronization holonomy unless the topology closes ($b_1 \ge 1$) with directional links. In the 65-day European optical-fiber campaign connecting seven optical clocks across NPL, LNE-SYRTE, PTB, and INRIM over 785–2,393 km fiber links (Pizzocaro et al. 2026, <em>Phys. Rev. Research</em> 8, 033250; dataset <code>10.5281/zenodo.16539534</code>), the homonuclear <sup>171</sup>Yb<sup>+</sup> E3 comparison across the 2,155 km NPL–PTB fiber link (705 km baseline) sets a static differential frequency-offset consistency bound of $(-7.1 \pm 7.7) \times 10^{-18}$ ($1\sigma$; conditional $95\%$ single-effect envelope $\le 2.2 \times 10^{-17}$, with $1$ s 3-node star-tree closure at $-4.39\times 10^{-20}$ on the $b_1 = 0$ tree). Concurrently, multi-atom optical lattice comparisons unmask a $\tau_{\rm DL} = 8.68\text{--}27.92 \times 10^{-18}$ sub-mHz between-day excess floor across the 705–915 km remote baselines versus $0.00 \times 10^{-18}$ co-located at NPL ($7.86\times 10^{-18}$ and $24.76\times 10^{-18}$ locally at PTB), isolating a four-clock common-epoch remote baseline excess $\sigma_{\rm baseline}(705\text{ km}) = 7.63\text{--}7.74 \times 10^{-18}$ on $212{,}605$ simultaneous $1$ s epochs—overlapping the Paper-1-motivated $100$ ks comparison band ($2.1\text{--}12.0 \times 10^{-18}$) with an eight-pair distance ordering of Spearman $\rho = +0.927$ (nominal $p = 9.4\times 10^{-4}$; grouped and leave-one-clock controls remain weaker, so clock-specific and environmental systematics must be excluded by pre-registered replication; Paper 33, Step 181).
     </p>
     <p>
         TEP Axiom 2 states: "In local freely falling frames, physics reduces exactly to 
@@ -101,28 +101,22 @@
 <h3>3.2 What Redshift Tests Measure</h3>
 
 <p>
-    All gravitational redshift experiments measure the same fundamental quantity: the ratio 
-    of proper times at different gravitational potentials.
+    Gravitational redshift and frequency-comparison experiments divide into three distinct observable classes: (i) local vertical redshift ratios within a single potential gradient, (ii) open-path long-baseline clock-frequency ratios across spatially separated laboratories, and (iii) closed-loop synchronization holonomy around non-trivial circuits ($b_1 \ge 1$). Local redshift experiments measure the ratio of proper times between two heights in a common gravitational potential:
 </p>
 
-<div class="equation">$$\frac{d\tau_1}{d\tau_2} = \sqrt{\frac{g_{00}(x_1)}{g_{00}(x_2)}} \approx 1 + \frac{\Phi_1 - \Phi_2}{c^2}$$</div>
-
-<p>
-    This ratio is:
-</p>
-<ul>
-    <li>Gauge-invariant (independent of coordinate choice)</li>
-    <li>Local (compares clocks at specific spacetime points)</li>
-    <li>Common to all metric theories satisfying EEP</li>
-</ul>
+<div class="equation">$$\frac{d\tau_1}{d\tau_2} = \sqrt{\frac{\tilde{g}_{00}(x_1)}{\tilde{g}_{00}(x_2)}} \approx \frac{A(\phi_1)}{A(\phi_2)}\left(1 + \frac{\Phi_1 - \Phi_2}{c^2}\right)$$</div>
 
 <p>
-    The experiments do not measure:
+    The conformal factor in this ratio is not an independent clock anomaly, because test bodies and clocks share the same lapse. In the static weak-field limit writing the matter-frame lapse $\tilde N\equiv\sqrt{-\tilde g_{00}}$, the free-fall acceleration is $\mathbf a_{\rm test} = -c^{2}\nabla\ln\tilde N$ while the clock-rate ratio is $d\tau_1/d\tau_2 \simeq \tilde N(\mathbf x_1)/\tilde N(\mathbf x_2)$, so the redshift between any two points equals the line integral of the acceleration measured along any connecting path, identically. Position invariance is therefore exact in any universal-coupling metric theory, TEP included. What redshift experiments constrain is the relation between the true lapse and the Newtonian potential inferred under a general-relativistic mass model — the screened-shear sector $S_\Sigma$ — rather than local position invariance itself (Paper 0, §7).
+</p>
+
+<p>
+    Local redshift ratios confirm EEP and local Lorentz invariance, while open-path long-baseline frequency comparisons remain sensitive to conformal-sector environmental clock-rate differences and distance-structured spatial covariance ($A(\phi_1)/A(\phi_2)$). Neither class, however, measures:
 </p>
 <ul>
-    <li>Absolute synchronization between distant clocks</li>
-    <li>Path-dependence of clock transport</li>
-    <li>Global integrability of the synchronization field</li>
+    <li>Closed-loop synchronization integrability ($\oint_C \tilde{\sigma}$)</li>
+    <li>Path-dependence of clock transport around non-trivial loops ($b_1 \ge 1$)</li>
+    <li>Non-exact disformal transport curvature ($B(\phi) \neq 0$)</li>
 </ul>
 
 <h3>3.3 The ACES Mission: A Missed Opportunity?</h3>
@@ -161,10 +155,10 @@
     
     <h4>What They Cannot Test</h4>
     <ul>
-        <li>Whether synchronization is globally integrable</li>
-        <li>Whether clock transport around closed loops accumulates holonomy</li>
-        <li>Whether the one-way speed of light is direction-independent</li>
-        <li>Any prediction that distinguishes GR from TEP</li>
+        <li>Whether synchronization is globally integrable around closed loops ($b_1 \ge 1$)</li>
+        <li>Whether clock transport around closed loops accumulates disformal holonomy</li>
+        <li>Whether one-way light transport exhibits path-dependent synchronization curvature</li>
+        <li>Closed-loop GR vs. TEP integrability predictions (whereas open-path long-baseline optical-clock comparisons remain sensitive to conformal-sector environmental rate structure and spatial covariance, as probed in Paper 33 Step 181)</li>
     </ul>
 </div>
 

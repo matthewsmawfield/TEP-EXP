@@ -1,0 +1,267 @@
+{
+  "source_model": "TEP/scripts/steps/step_15_holonomy_amplitude.py (Paper 0 Appendix E R6 conditional reduced-connection diagnostic) + TEP/scripts/steps/step_88_microscopic_disformal_eft_closure.py (Paper 0 Appendix E R22 Z(xi)^-1-dressed two-branch evaluation with the canonical Gauss-flux gradient)",
+  "status": "R6 values are conditional reduced-connection diagnostics; R22 values are direct Z(xi)^-1-dressed two-branch EFT benchmark evaluations using the Gauss-flux gradient and a conditional local depth proxy for the envelope, with the algebraic-proxy derivative retained only as a diagnostic",
+  "estimator_convention": "H_raw = oint_cw Delta_ij - oint_ccw Delta_ji = 2 * H_one_orientation (for T-odd circulation H_ccw = -H_cw); both one-orientation H_cw and full direction-reversed H_resid = H_cw - H_ccw are tabulated explicitly",
+  "normalization_B0": 1.0,
+  "u_thresh": 5.284469530467727e-09,
+  "paper0_provenance": {
+    "paper0_doi": "10.5281/zenodo.16921911",
+    "paper0_git_head": "82734ae3ee044888b2c121ee6ac4766845849973",
+    "step_15_script_sha256": "903a7a88778b580c5d7fac800825b8f3a132df15b4c6e877799b0b2694a63865",
+    "step_15_results_sha256": "48eee9d073b58b382d00c44f6ed1774fcb6695536fb53875ca589a541225dc64",
+    "step_88_script_sha256": "5d79d6e40baf6ecb1c748d06eff0fcd0b35ca43f1104d9ec967eb974b0b4162e",
+    "step_88_results_sha256": "44b7b1fcf129bc6626f1bc8ed6a707a20e8c89413fb43a8464c7ec32bf08c14d",
+    "this_script_sha256": "23ca8a611238d177063d4d836c57286ee43a72623dd7c7e368b5e8c4b6d89fdc",
+    "undressed_cassini_doppler_max_B0": 1.8488777834152102e-05
+  },
+  "benchmarks": {
+    "paper0_R6_reference_2000km_60deg": {
+      "label": "paper0_R6_reference_2000km_60deg",
+      "geometry": {
+        "satellite_altitude_km": 2000.0,
+        "ground_separation_deg": 60.0,
+        "ground_surface_arc_km": 6671.695598673524,
+        "slant_leg_AS_km": 4276.700847262589,
+        "slant_leg_SB_km": 4276.700847262589,
+        "one_loop_path_km": 15225.097293198702,
+        "six_link_path_km": 30450.194586397403,
+        "one_loop_light_time_s": 0.050784180430949635,
+        "six_link_light_time_s": 0.10156836086189927
+      },
+      "one_orientation_H_s": -4.3300560635264217e-13,
+      "one_orientation_abs_H_s": 4.3300560635264217e-13,
+      "one_orientation_abs_H_as": 433005.6063526422,
+      "reversed_orientation_H_s": 4.3300560635259587e-13,
+      "orientation_reversal_residual_s": 4.629666880561074e-26,
+      "quadrature_diff_128_vs_256_s": 4.6246181707676596e-26,
+      "exact_connection_s0_1_control_s": -1.3293953255692842e-24,
+      "direction_reversed_estimator_H_diff_s": -8.660112127052381e-13,
+      "direction_reversed_estimator_abs_H_diff_s": 8.660112127052381e-13,
+      "direction_reversed_estimator_abs_H_diff_as": 866011.2127052381,
+      "fractional_one_orientation_at_B0_1": 8.52638760098516e-12,
+      "fractional_diff_estimator_at_B0_1": 8.526387600984704e-12,
+      "null_100as_B0_bound_diff_estimator": 0.00011547194601282459,
+      "null_100as_B0_bound_one_orientation": 0.00023094389202563684,
+      "null_1e18_fractional_B0_bound_diff_estimator": 1.172829628205632e-07,
+      "null_1e18_fractional_B0_bound_one_orientation": 1.1728296282055693e-07,
+      "null_1e19_fractional_B0_bound_diff_estimator": 1.1728296282056318e-08,
+      "null_1e19_fractional_B0_bound_one_orientation": 1.1728296282055692e-08,
+      "legs_s": {
+        "A->S": -3.6852088299583097e-10,
+        "S->B": 3.680878670446722e-10,
+        "B->A": 1.03448060975476e-17
+      },
+      "direct_two_branch_Z_dressed_B0_1": {
+        "one_orientation_H_gauss_flux_s": -1.2715741023177383e-20,
+        "one_orientation_abs_H_gauss_flux_s": 1.2715741023177383e-20,
+        "one_orientation_abs_H_gauss_flux_as": 0.012715741023177383,
+        "direction_reversed_abs_H_gauss_flux_s": 2.5431482046354766e-20,
+        "direction_reversed_abs_H_gauss_flux_as": 0.025431482046354766,
+        "fractional_diff_estimator_gauss_flux": 2.5038153669682638e-19,
+        "equivalent_undressed_R6_B0_for_same_amplitude": 2.9366227218826382e-08,
+        "legs_gauss_flux_s": {
+          "A->S": -2.1492984838787266e-19,
+          "S->B": 1.765785373968229e-19,
+          "B->A": 2.5635569967872377e-20
+        },
+        "algebraic_proxy_diagnostic": {
+          "one_orientation_H_s": 3.659966034301564e-20,
+          "direction_reversed_abs_H_s": 7.319932068603128e-20,
+          "direction_reversed_abs_H_as": 0.07319932068603127,
+          "fractional_diff_estimator": 7.206720538396354e-19,
+          "legs_s": {
+            "A->S": 6.384401731591034e-19,
+            "S->B": -5.276088845992549e-19,
+            "B->A": -7.423162821683289e-20
+          }
+        }
+      }
+    },
+    "MEO_20000km_1000km_arc": {
+      "label": "MEO_20000km_1000km_arc",
+      "geometry": {
+        "satellite_altitude_km": 20000.0,
+        "ground_separation_deg": 8.993216059187306,
+        "ground_surface_arc_km": 1000.0,
+        "slant_leg_AS_km": 20025.840185365683,
+        "slant_leg_SB_km": 20025.840185365683,
+        "one_loop_path_km": 41051.68037073137,
+        "six_link_path_km": 82103.36074146273,
+        "one_loop_light_time_s": 0.13693022138336014,
+        "six_link_light_time_s": 0.2738604427667203
+      },
+      "one_orientation_H_s": -9.16139267950639e-14,
+      "one_orientation_abs_H_s": 9.16139267950639e-14,
+      "one_orientation_abs_H_as": 91613.9267950639,
+      "reversed_orientation_H_s": 9.16139267950639e-14,
+      "orientation_reversal_residual_s": 0.0,
+      "quadrature_diff_128_vs_256_s": 0.0,
+      "exact_connection_s0_1_control_s": 6.591464608674799e-24,
+      "direction_reversed_estimator_H_diff_s": -1.832278535901278e-13,
+      "direction_reversed_estimator_abs_H_diff_s": 1.832278535901278e-13,
+      "direction_reversed_estimator_abs_H_diff_as": 183227.8535901278,
+      "fractional_one_orientation_at_B0_1": 6.690555661819509e-13,
+      "fractional_diff_estimator_at_B0_1": 6.690555661819509e-13,
+      "null_100as_B0_bound_diff_estimator": 0.0005457685501446486,
+      "null_100as_B0_bound_one_orientation": 0.0010915371002892971,
+      "null_1e18_fractional_B0_bound_diff_estimator": 1.4946441679076446e-06,
+      "null_1e18_fractional_B0_bound_one_orientation": 1.4946441679076446e-06,
+      "null_1e19_fractional_B0_bound_diff_estimator": 1.4946441679076446e-07,
+      "null_1e19_fractional_B0_bound_one_orientation": 1.4946441679076446e-07,
+      "legs_s": {
+        "A->S": -5.488641528810497e-09,
+        "S->B": 5.488549914629348e-09,
+        "B->A": 2.543532473305143e-19
+      },
+      "direct_two_branch_Z_dressed_B0_1": {
+        "one_orientation_H_gauss_flux_s": -5.657927703529477e-21,
+        "one_orientation_abs_H_gauss_flux_s": 5.657927703529477e-21,
+        "one_orientation_abs_H_gauss_flux_as": 0.005657927703529477,
+        "direction_reversed_abs_H_gauss_flux_s": 1.1315855407058953e-20,
+        "direction_reversed_abs_H_gauss_flux_as": 0.011315855407058954,
+        "fractional_diff_estimator_gauss_flux": 4.1318748419291024e-20,
+        "equivalent_undressed_R6_B0_for_same_amplitude": 6.175837999157048e-08,
+        "legs_gauss_flux_s": {
+          "A->S": -3.749224320945319e-18,
+          "S->B": 3.742906164560315e-18,
+          "B->A": 6.602286814745169e-22
+        },
+        "algebraic_proxy_diagnostic": {
+          "one_orientation_H_s": 1.610252532331708e-20,
+          "direction_reversed_abs_H_s": 3.220505064663416e-20,
+          "direction_reversed_abs_H_as": 0.03220505064663416,
+          "fractional_diff_estimator": 1.1759361865552953e-19,
+          "legs_s": {
+            "A->S": 1.1055611748583777e-17,
+            "S->B": -1.1037600406338073e-17,
+            "B->A": -1.9088169223875937e-21
+          }
+        }
+      }
+    },
+    "MEO_20000km_2000km_arc": {
+      "label": "MEO_20000km_2000km_arc",
+      "geometry": {
+        "satellite_altitude_km": 20000.0,
+        "ground_separation_deg": 17.986432118374612,
+        "ground_surface_arc_km": 2000.0,
+        "slant_leg_AS_km": 20103.003095896795,
+        "slant_leg_SB_km": 20103.003095896795,
+        "one_loop_path_km": 42206.00619179359,
+        "six_link_path_km": 84412.01238358718,
+        "one_loop_light_time_s": 0.1407805409999786,
+        "six_link_light_time_s": 0.2815610819999572
+      },
+      "one_orientation_H_s": -3.636446795311195e-13,
+      "one_orientation_abs_H_s": 3.636446795311195e-13,
+      "one_orientation_abs_H_as": 363644.67953111953,
+      "reversed_orientation_H_s": 3.636446795296383e-13,
+      "orientation_reversal_residual_s": 1.481240966289873e-24,
+      "quadrature_diff_128_vs_256_s": 0.0,
+      "exact_connection_s0_1_control_s": 5.504730943458341e-24,
+      "direction_reversed_estimator_H_diff_s": -7.272893590607578e-13,
+      "direction_reversed_estimator_abs_H_diff_s": 7.272893590607578e-13,
+      "direction_reversed_estimator_abs_H_diff_as": 727289.3590607578,
+      "fractional_one_orientation_at_B0_1": 2.5830606769097073e-12,
+      "fractional_diff_estimator_at_B0_1": 2.583060676904446e-12,
+      "null_100as_B0_bound_diff_estimator": 0.0001374968556244833,
+      "null_100as_B0_bound_one_orientation": 0.0002749937112484065,
+      "null_1e18_fractional_B0_bound_diff_estimator": 3.871376344122142e-07,
+      "null_1e18_fractional_B0_bound_one_orientation": 3.871376344114257e-07,
+      "null_1e19_fractional_B0_bound_diff_estimator": 3.871376344122142e-08,
+      "null_1e19_fractional_B0_bound_one_orientation": 3.8713763441142567e-08,
+      "legs_s": {
+        "A->S": -5.488943804255968e-09,
+        "S->B": 5.488580158565281e-09,
+        "B->A": 1.0111555520769416e-18
+      },
+      "direct_two_branch_Z_dressed_B0_1": {
+        "one_orientation_H_gauss_flux_s": -2.2309244003818677e-20,
+        "one_orientation_abs_H_gauss_flux_s": 2.2309244003818677e-20,
+        "one_orientation_abs_H_gauss_flux_as": 0.022309244003818677,
+        "direction_reversed_abs_H_gauss_flux_s": 4.4618488007637354e-20,
+        "direction_reversed_abs_H_gauss_flux_as": 0.044618488007637354,
+        "fractional_diff_estimator_gauss_flux": 1.584642495107008e-19,
+        "equivalent_undressed_R6_B0_for_same_amplitude": 6.134901803756357e-08,
+        "legs_gauss_flux_s": {
+          "A->S": -3.746921084628476e-18,
+          "S->B": 3.721996611177029e-18,
+          "B->A": 2.6152294476285202e-21
+        },
+        "algebraic_proxy_diagnostic": {
+          "one_orientation_H_s": 6.350920554051661e-20,
+          "direction_reversed_abs_H_s": 1.2701841108103322e-19,
+          "direction_reversed_abs_H_as": 0.12701841108103323,
+          "fractional_diff_estimator": 4.51110696143543e-19,
+          "legs_s": {
+            "A->S": 1.1049583313661933e-17,
+            "S->B": -1.0978512155113625e-17,
+            "B->A": -7.561953007790952e-21
+          }
+        }
+      }
+    },
+    "MEO_20000km_3000km_arc": {
+      "label": "MEO_20000km_3000km_arc",
+      "geometry": {
+        "satellite_altitude_km": 20000.0,
+        "ground_separation_deg": 26.979648177561916,
+        "ground_surface_arc_km": 3000.0,
+        "slant_leg_AS_km": 20230.430373339543,
+        "slant_leg_SB_km": 20230.430373339543,
+        "one_loop_path_km": 43460.860746679085,
+        "six_link_path_km": 86921.72149335817,
+        "one_loop_light_time_s": 0.1449661799422251,
+        "six_link_light_time_s": 0.2899323598844502
+      },
+      "one_orientation_H_s": -8.077493970066084e-13,
+      "one_orientation_abs_H_s": 8.077493970066084e-13,
+      "one_orientation_abs_H_as": 807749.3970066084,
+      "reversed_orientation_H_s": 8.077493970066084e-13,
+      "orientation_reversal_residual_s": 0.0,
+      "quadrature_diff_128_vs_256_s": 1.4812914533878071e-24,
+      "exact_connection_s0_1_control_s": 1.1045626068787445e-23,
+      "direction_reversed_estimator_H_diff_s": -1.6154987940132168e-12,
+      "direction_reversed_estimator_abs_H_diff_s": 1.6154987940132168e-12,
+      "direction_reversed_estimator_abs_H_diff_as": 1615498.7940132169,
+      "fractional_one_orientation_at_B0_1": 5.571985116311468e-12,
+      "fractional_diff_estimator_at_B0_1": 5.571985116311468e-12,
+      "null_100as_B0_bound_diff_estimator": 6.190038666112547e-05,
+      "null_100as_B0_bound_one_orientation": 0.00012380077332225094,
+      "null_1e18_fractional_B0_bound_diff_estimator": 1.7946925182420053e-07,
+      "null_1e18_fractional_B0_bound_one_orientation": 1.7946925182420053e-07,
+      "null_1e19_fractional_B0_bound_diff_estimator": 1.794692518242005e-08,
+      "null_1e19_fractional_B0_bound_one_orientation": 1.794692518242005e-08,
+      "legs_s": {
+        "A->S": -5.489443826559089e-09,
+        "S->B": 5.488636074910294e-09,
+        "B->A": 2.251788824606405e-18
+      },
+      "direct_two_branch_Z_dressed_B0_1": {
+        "one_orientation_H_gauss_flux_s": -4.901731959344328e-20,
+        "one_orientation_abs_H_gauss_flux_s": 4.901731959344328e-20,
+        "one_orientation_abs_H_gauss_flux_as": 0.04901731959344328,
+        "direction_reversed_abs_H_gauss_flux_s": 9.803463918688656e-20,
+        "direction_reversed_abs_H_gauss_flux_as": 0.09803463918688655,
+        "fractional_diff_estimator_gauss_flux": 3.381208396019352e-19,
+        "equivalent_undressed_R6_B0_for_same_amplitude": 6.068382071852201e-08,
+        "legs_gauss_flux_s": {
+          "A->S": -3.743017383844857e-18,
+          "S->B": 3.688210129225646e-18,
+          "B->A": 5.7899350257677774e-21
+        },
+        "algebraic_proxy_diagnostic": {
+          "one_orientation_H_s": 1.3960119655578966e-19,
+          "direction_reversed_abs_H_s": 2.792023931115793e-19,
+          "direction_reversed_abs_H_as": 0.2792023931115793,
+          "fractional_diff_estimator": 9.62967256887549e-19,
+          "legs_s": {
+            "A->S": 1.1039332731509994e-17,
+            "S->B": -1.0882986520704018e-17,
+            "B->A": -1.6745014250186908e-20
+          }
+        }
+      }
+    }
+  }
+}

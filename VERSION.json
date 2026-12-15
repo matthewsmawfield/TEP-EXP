@@ -1,9 +1,9 @@
 {
-  "version": "0.9",
+  "version": "0.10",
   "codename": "Istanbul",
   "description": "Paper 9: What Do Precision Tests of General Relativity Actually Measure?",
-  "date": "2026-10-17",
+  "date": "2026-12-15",
   "paper": "9",
   "doi": "10.5281/zenodo.18109760",
-  "previous_version": "0.8"
+  "previous_version": "0.9"
 }

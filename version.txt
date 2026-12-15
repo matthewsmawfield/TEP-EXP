@@ -1,5 +1,5 @@
-v0.9 (Istanbul) — 17 October 2026 — Unstretched-space ADM multimessenger synthesis and precision-test taxonomy update
+v0.10 (Istanbul) — 15 December 2026 — Relativistic binary-pulsar dipole closure, MEO triangle holonomy benchmarks, and multimessenger taxonomy
 
-- Updated the introduction, methodology, and multimessenger sections to incorporate the unified (3+1) ADM matter metric g_tilde_munu = -A_loc^2(u_grav) U_mu U_nu + A_sp^2(u_drift) Pi_munu, showing that intermediate clock depth -beta_A u_grav(x) refracts light across galaxies and clusters while preserving c_GW = c_gamma identically on the shared temporal-lapse cone
-- Aligned Solar-System PPN and time-transfer benchmarks with the selected two-branch kinetic sector P_,X = k sqrt(xi) + 2xi (k = 16.03)
-- Rolled companion citations forward (Paper 0 -> v0.16, Paper 11 -> v0.12, Paper 18 -> v0.8, Paper 30 DOI corrected) and synchronized the shared core library
+- Added relativistic compact-body Tolman-Oppenheimer-Volkoff scalar-charge suppression benchmarks demonstrating compliance with asymmetric pulsar-white-dwarf dipole radiation and triple-system Strong Equivalence Principle bounds under the unified screening operator
+- Computed quantitative Medium Earth Orbit and continental optical-fibre closed-loop synchronization holonomy benchmarks separating reciprocity-even two-way cancellation from non-exact loop circulation
+- Refined the gravitational-redshift and GW170817 shared-cone audit under the standalone chronometric formulation and synchronized companion citations

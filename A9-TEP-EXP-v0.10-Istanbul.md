@@ -1,7 +1,7 @@
 # What Do Precision Tests of General Relativity Actually Measure?
 **Matthew Lukin Smawfield**
-Version: v0.9 (Istanbul)
-First published: 31 December 2025 · Last updated: 17 October 2026
+Version: v0.10 (Istanbul)
+First published: 31 December 2025 · Last updated: 15 December 2026
 DOI: 10.5281/zenodo.18109760
 
 ---
@@ -10,9 +10,13 @@ DOI: 10.5281/zenodo.18109760
 
 Most high-precision tests of general relativity constrain reciprocity-even, largely local observables within single-metric frameworks. This leaves open a specific underdetermination between General Relativity (GR) and a class of two-metric disformal scalar-tensor modifications, exemplified here by the Temporal Equivalence Principle (TEP).
 
-This paper formalizes a measurement taxonomy distinguishing gauge-invariant from convention-dependent observables and identifies six recurring scope limitations in the experimental canon: (1) two-way measurement dominance; (2) local/global conflation; (3) model-dependent calibration; (4) single-path multi-messenger constraints on differential propagation that do not directly test common-mode conformal clock-sector structure; (5) theory-laden data reduction; and (6) proximity-regime screening underdetermination in the tested configuration, whereby tests performed in high-acceleration environments probe only the screened regime where incremental field gradients are continuously suppressed, leaving the active-shear low-acceleration regime unexplored. These characteristics do not diminish the experimental achievements but indicate that, in many cases, the tests primarily constrain parameter space within assumed frameworks rather than systematically discriminating between alternatives.
+This paper formalizes a measurement taxonomy distinguishing gauge-invariant from convention-dependent observables and identifies six recurring scope limitations in the experimental canon: (1) two-way measurement dominance; (2) local/global conflation; (3) model-dependent calibration; (4) single-path multi-messenger constraints on differential propagation that do not directly test common-mode conformal clock-sector structure; (5) theory-laden data reduction; and (6) proximity-regime screening underdetermination in the tested configuration, whereby tests performed in high-acceleration environments probe only the screened regime where incremental field gradients are continuously suppressed, leaving the active-shear low-acceleration regime unexplored.
 
-Discriminating observables—specifically loop asymmetries, spatial correlations, and proximity-regime screening transitions—are proposed, together with experimental configurations capable of resolving the underdetermination. These include large-area triangle holonomy tests (targeting residual synchronization holonomy $H_{\rm resid}$), interplanetary closed-loop timing, altitude-varying optical clock networks to map continuous geometric screening, and matter-wave interferometry.
+These characteristics do not diminish the experimental achievements but indicate that, in many cases, the tests primarily constrain parameter space within assumed frameworks rather than systematically discriminating between alternatives.
+
+Discriminating observables—specifically loop asymmetries, spatial correlations, and proximity-regime screening transitions—are proposed, together with experimental configurations capable of resolving the underdetermination. Under Paper 0's unified local covariant $\sigma = 1$ Causal Area Reciprocity closure (which enforces exact Tolman-charge equality for compact stars so binary-pulsar dipole and triple-system Strong Equivalence Principle bounds pass by $54.7\times$ to $9.15\times 10^9\times$) and kinetically dressed chronometric disformal normalization anchored to the derived cosmic-drift scale $\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91\ \mathrm{meV}$ ($Z(\xi) = 1 + k\sqrt{\xi} + 2\xi$), the canonical unit coefficient $B_0 = +1$ clears Cassini solar conjunction ($B_0 \le 18.1$ Shapiro, $B_0 \le 498.3$ Doppler) and GW170817 ($B_0 \le 2.76$ Solar-circle, $B_0 \le 86.6$ halo path) while defining a conditional $Z$-dressed Earth–satellite closed-loop synchronization holonomy $|H_{\rm resid}| = 2.54\times 10^{-20}\ \mathrm{s}$ on the 2,000 km / $60^\circ$ reference loop ($1.27\times 10^{-20}\ \mathrm{s}$ single-orientation; algebraic-depth-proxy diagnostic $7.32\times 10^{-20}\ \mathrm{s}$) and $|H_{\rm resid}| = 1.13\times 10^{-20}$ to $9.80\times 10^{-20}\ \mathrm{s}$ ($4.13\times 10^{-20}$ to $3.38\times 10^{-19}$ fractional) across the proposed 20,000 km MEO $1{,}000\text{--}3{,}000\ \mathrm{km}$ triangles (versus $|H_{\rm resid}| \le 3.39\times 10^{-18}$ to $2.99\times 10^{-17}\ \mathrm{s}$ under the undressed Cassini ceiling).
+
+Paper 16 separately reports a locally repaired, single-sightline phase-closure detection after artifact exclusion; it does not claim continuous nanosecond proper-time circulation, exact $\pi$ quantization, or multi-sightline replication, and its injection-calibrated transfer efficiency and independent replication remain open. Direction-reversed $\mathrm{CW} - \mathrm{CCW}$ MEO triangle holonomy tests at $10^{-18}\text{--}10^{-20}$ fractional precision directly probe this canonical kinetically dressed regime alongside interplanetary closed-loop timing, altitude-varying optical clock networks, and matter-wave interferometry.
 
 Keywords: general relativity, experimental tests, underdetermination, synchronization, GPS, gravitational redshift, Shapiro delay, multi-messenger astronomy
 
@@ -22,7 +26,7 @@ General relativity stands as one of the most precisely tested theories in physic
 
 Because these experiments achieve extraordinary precision across diverse regimes, their combined bounds tightly restrict deviations within standard single-metric post-Newtonian and local-Lorentz-invariance parameterizations. A central methodological question, however, is which specific geometric sectors and observable classes are constrained by this canon, and which remain underdetermined by existing measurement geometries.
 
-This paper conducts a systematic methodological investigation of what the canonical precision tests of general relativity actually measure and constrain. The analysis shows that the canonical tests share structural features—most notably two-way signal paths, local single-frame comparisons, and high-density screening environments—that leave specific two-metric and non-exact clock-transport observables, exemplified here by the Temporal Equivalence Principle (TEP), largely untested by current configurations.
+This paper conducts a systematic methodological investigation of what the canonical precision tests of general relativity actually measure and constrain. The analysis shows that the canonical tests share structural features—most notably two-way signal paths, local single-frame comparisons, and high-density screened environments—that leave specific two-metric and non-exact clock-transport observables, exemplified here by the Temporal Equivalence Principle (TEP), largely untested by current configurations.
 
 ### 1.1 The Textbook Narrative
 
@@ -78,13 +82,13 @@ Sector map: The conformal factor A(φ) governs clock rates and spatial correlati
 
 Screening and PPN compatibility: Rather than invoking discrete thin-shell boundaries, screening operates via the continuous spatial profile of the scalar time field, termed Temporal Topology. The locally active gradient sector, Temporal Shear, is suppressed in screened regimes by environmental state and boundary conditions, ensuring short-range Temporal Shear suppression while leaving the field light cosmologically. Near massive bodies, suppression of Temporal Shear suppresses the active-gradient/source-charge response $S_\Sigma$; the conformal amplitude/clock response $S_A$ is a distinct projection of the same environmental state, cleanly preserving PPN bounds without rigid boundary approximations.
 
-1. The Action: For comparison, the canonical scalar baseline is defined in the Einstein frame ($g_{\mu\nu}$) by the action below; the operative screening realization replaces the scalar sector by the selected two-branch $P(X,\phi)$ completion $P(X,\phi)=-V(\phi)+\frac{2k}{3\Lambda_X^2}X|X|^{1/2}+X|X|/\Lambda_X^4$ with derived $k\simeq16.03$, which carries no canonical unit small-$|X|$ term (Paper 0, §2.2):
+1. The Action: For comparison, the canonical scalar baseline is defined in the Einstein frame ($g_{\mu\nu}$) by the action below; the operative screening realization replaces the scalar sector by the two-branch chronometric completion $\Lambda_T^4\mathcal{P}(\xi) - V(\phi) = -V(\phi)+\frac{2k}{3\Lambda_T^2}X|X|^{1/2}+X|X|/\Lambda_T^4$ with derived cosmic-drift scale $\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91\text{ meV}$ and $k\simeq16.03$, which carries no canonical unit small-$|X|$ term (Paper 0, §2.2):
 
 $$S = \int d^4x \sqrt{-g} \left[ \frac{M_{\rm Pl}^2}{2} R - \frac{1}{2}
 (\partial\phi)^2 - V(\phi) \right] + S_{matter}[\psi,
 \tilde{g}_{\mu\nu}]$$
 
-2. The Metrics: Gravity is governed by $g_{\mu\nu}$. All matter fields $\psi$ and clocks couple universally to the *matter metric* $\tilde{g}_{\mu\nu}$, written in isotropic conformal–disformal shorthand as (see Paper 0, §2.2 for the resolved preferred-foliation $(A_{\rm loc}, A_{\rm sp})$ decomposition along the cosmic temporal flow $U_\mu$):
+2. The Metrics: Gravity is governed by $g_{\mu\nu}$. All matter fields $\psi$ and clocks couple universally to the *matter metric* $\tilde{g}_{\mu\nu}$, written in isotropic conformal–disformal shorthand as (see Paper 0, §2.2 for the canonical $\sigma = 1$ Causal Area Reciprocity $(A_{\rm loc}, A_{\rm sp})$ decomposition along the chronometric temporal flow $U_\mu$):
 
 $$\tilde{g}_{\mu\nu} = A^2(\phi) g_{\mu\nu} + B(\phi) \nabla_\mu\phi
 \nabla_\nu\phi$$
@@ -93,7 +97,7 @@ $$\tilde{g}_{\mu\nu} = A^2(\phi) g_{\mu\nu} + B(\phi) \nabla_\mu\phi
 
 - Clocks: Ideal clocks measure proper time $\tau$ defined by $d\tau^2 = -\tilde{g}_{\mu\nu} dx^\mu dx^\nu$.
 
-- Light: Photons propagate on null geodesics of $\tilde{g}_{\mu\nu}$. (In the conformal limit $B=0$, these coincide with $g_{\mu\nu}$ null geodesics).
+- Light: Photons propagate on null geodesics of $\tilde{g}_{\mu\nu}$. (In the isotropic-conformal subclass $B=0$ with $A_{\rm loc}=A_{\rm sp}$, these coincide with $g_{\mu\nu}$ null geodesics; in the resolved metric at $B=0$ they follow the shared temporal-lapse cone with coordinate speed $c_{\rm eff}=c\,N_{\rm GR}A_{\rm loc}^2/A_{\rm sp}$ on the canonical $\sigma=1$ branch.)
 
 - Test Particles: Massive bodies follow geodesics of $\tilde{g}_{\mu\nu}$.
 
@@ -105,7 +109,7 @@ The key distinguishing predictions are therefore not local redshift or two-way l
 
 - A convention-independent residual synchronization holonomy Hresid can be defined for direction-reversing, one-way closed loops after subtracting modeled GR loop effects
 
-- Light and gravitational-wave propagation remain consistent with existing constraints: conformal rescaling preserves null cones, and any disformal cone tilt is bounded at the 10<sup>−15</sup> level
+- Light and gravitational-wave propagation remain consistent with existing constraints: shared-cone Causal Area Reciprocity ($F_{\rm TT}=A_{\rm loc}^2/A_{\rm sp}$) aligns photon and graviton cones ($c_{\rm GW}=c_\gamma$) while enforcing linear $\gamma_{\rm PPN}=1$ in the screened Solar System, and any disformal cone tilt is bounded below the 10<sup>−15</sup> level
 
 - In high-acceleration environments (enclosed $M/r^2 \gtrsim g_t/G$), the suppression of Temporal Shear (vanishing incremental field gradient) reduces the effective scalar coupling, preserving PPN bounds through continuous geometric screening rather than discrete boundary cutoffs
 
@@ -259,7 +263,7 @@ The operative quantity for Temporal Shear coupling and clock-sector effects is t
 
 $$\Sigma_\mu^{\text{obs}} = \mathcal{S}_\Sigma(\mathcal{E}) \, \nabla_\mu \ln A(\phi),$$
 
-where the environmental state is $$\mathcal{E} = \{\rho, \Phi/c^2, \nabla\rho, \nabla\Phi, \text{compactness}, R_T(M), \text{proximity}, T, z, \text{boundary geometry}, \text{coherence volume}\}.$$ This single operator unifies density screening, compactness screening, proximity screening, thermodynamic/environmental-state response, lensing/cosmological covariance screening, and wide-binary environmental screening across the entire TEP corpus.
+where the environmental state is $$\mathcal{E} = \{\rho, \Phi/c^2, \nabla\rho, \nabla\Phi, \text{compactness}, R_T(M), \text{proximity}, T, z, \text{boundary geometry}, \text{coherence volume}\}.$$ This single operator unifies density-saturation, compactness, proximity, thermodynamic/environmental-state response, lensing/cosmological covariance screening, and wide-binary environmental screening across the entire TEP corpus.
 
 The experimental consequence is that existing precision tests probe the deeply screened regime, where Temporal Shear vanishes continuously. They are insensitive to the field's behavior in the active-shear dilute regime where large-scale structural effects originate. This creates an observable underdetermination in the tested proximity-regime configuration: experiments constrain the screened limit while leaving the active-shear limit largely unexplored.
 
@@ -310,7 +314,7 @@ The following table summarizes which theoretical sectors the canonical precision
 | Cepheids/pulsars/JWST | κX clock-response sector (astronomical distance-ladder) |
 | Triangle holonomy | Hresid (residual synchronization holonomy) |
 
-The pattern is clear: existing tests constrain source-coupling, composition, and light-propagation sectors, but do not directly probe the clock-response coefficients κ<sub>X</sub> or the residual holonomy H<sub>resid</sub> that discriminate TEP from GR. These coefficients nonetheless occupy a shared phenomenological regime across independent channels: the Cepheid ladder-level response is measured at κ<sub>Cep</sub> = (0.665–1.275) × 10<sup>6</sup> mag in Paper 11 (multi-block joint to redshift-only estimators), bracketing the prespecified channel benchmark κ<sub>gal</sub> = (9.6 ± 4.0) × 10<sup>5</sup> mag — grounded in the Cepheid envelope density ratio ρ<sub>T</sub>/⟨ρ⟩(10 d) = 8.45 × 10<sup>5</sup>, which at unit bare coupling λ₀ = |β<sub>A</sub>| = 1 predicts |κ<sub>P²</sub>| = 1.196 × 10<sup>6</sup> mag against the SH0ES fit (1.191 ± 0.480) × 10<sup>6</sup> mag (λ₀ = 0.995 ± 0.401; Paper 11, Step 62) — while the millisecond-pulsar channel's analogous full response coefficient is κ̃<sub>MSP</sub> ~ 2.9 × 10<sup>4</sup>, drawn from an unsuppressed geometric scale of ~10<sup>6</sup> (Paper 10). None of these figures is directly comparable to Cassini's γ constraint or MICROSCOPE's composition bounds.
+The pattern is clear: existing tests constrain source-coupling, composition, and light-propagation sectors, but do not directly probe the clock-response coefficients κ<sub>X</sub> or the residual holonomy H<sub>resid</sub> that discriminate TEP from GR. These coefficients nonetheless occupy a shared phenomenological regime across independent channels: the Cepheid ladder-level response is measured at κ<sub>Cep</sub> = (0.665–1.275) × 10<sup>6</sup> mag in Paper 11 (multi-block joint to redshift-only estimators), bracketing the prespecified channel benchmark κ<sub>gal</sub> = (9.6 ± 4.0) × 10<sup>5</sup> mag — grounded in the Cepheid envelope density ratio ρ<sub>T</sub>/⟨ρ⟩(10 d) = 8.45 × 10<sup>5</sup>, where the SH0ES period-quadratic carrier fit (1.191 ± 0.480) × 10<sup>4</sup> mag constrains the amplitude-sector product λ₀ ρ<sub>T</sub> = 0.199 ± 0.080 g cm⁻³ (Paper 11, Steps 62 and 67; λ₀ = 0.010 ± 0.004 at ρ<sub>T</sub> = 20 g cm⁻³) — while the millisecond-pulsar channel's analogous full response coefficient is κ̃<sub>MSP</sub> ~ 2.9 × 10<sup>4</sup>, drawn from an unsuppressed geometric scale of ~10<sup>6</sup> (Paper 10). None of these figures is directly comparable to Cassini's γ constraint or MICROSCOPE's composition bounds.
 
 ## 3. The Gravitational Redshift Tests
 
@@ -362,33 +366,27 @@ The quoted statement reveals the experimental configuration: clock ensembles sha
 
 The measurement scale (millimeters) is vastly smaller than any curvature scale. These are quintessentially local tests of the equivalence principle, not probes of global spacetime structure.
 
-Optical clock metrology also includes long-baseline comparisons (for example via phase-stabilized fiber links) used for relativistic geodesy and time-scale realization. These experiments extend the baseline, but they still primarily target reciprocity-even observables such as frequency ratios and potential differences, and they typically rely on link designs and models that suppress non-reciprocal path terms.
+Optical clock metrology also includes long-baseline comparisons (for example via phase-stabilized optical fiber links) used for relativistic geodesy and time-scale realization. These experiments must be carefully distinguished from closed-loop holonomy tests. Active two-way Doppler noise cancellation suppresses first-order propagation-path noise and reciprocity-odd link perturbations, but it does *not* cancel endpoint proper-frequency differences between spatially separated clocks: the exact-one-form identity $\oint_C d\ln A = 0$ applies strictly to synchronization transport around a closed loop returning to its starting point, whereas an open-path frequency comparison between remote laboratories retains endpoint conformal rate ratios $\nu_2/\nu_1 = A(\phi_2)/A(\phi_1)$ just as relativistic geodesy retains gravitational potential differences (Paper 0, §2.2–2.3).
 
-As a result, even when baselines extend to regional or continental scales, the dominant observable remains a redshift-type comparison rather than a direction-reversing closed-loop residual holonomy H<sub>resid</sub> or a deliberately constructed spatial correlation statistic.
+Open-path continental fiber links therefore probe the conformal clock-rate amplitude and spatial-covariance sector directly, while remaining structurally blind to closed-loop synchronization holonomy unless the topology closes ($b_1 \ge 1$) with directional links. In the 65-day European optical-fiber campaign connecting seven optical clocks across NPL, LNE-SYRTE, PTB, and INRIM over 785–2,393 km fiber links (Pizzocaro et al. 2026, *Phys. Rev. Research* 8, 033250; dataset `10.5281/zenodo.16539534`), the homonuclear <sup>171</sup>Yb<sup>+</sup> E3 comparison across the 2,155 km NPL–PTB fiber link (705 km baseline) sets a static differential frequency-offset consistency bound of $(-7.1 \pm 7.7) \times 10^{-18}$ ($1\sigma$; conditional $95\%$ single-effect envelope $\le 2.2 \times 10^{-17}$, with $1$ s 3-node star-tree closure at $-4.39\times 10^{-20}$ on the $b_1 = 0$ tree). Concurrently, multi-atom optical lattice comparisons unmask a $\tau_{\rm DL} = 8.68\text{--}27.92 \times 10^{-18}$ sub-mHz between-day excess floor across the 705–915 km remote baselines versus $0.00 \times 10^{-18}$ co-located at NPL ($7.86\times 10^{-18}$ and $24.76\times 10^{-18}$ locally at PTB), isolating a four-clock common-epoch remote baseline excess $\sigma_{\rm baseline}(705\text{ km}) = 7.63\text{--}7.74 \times 10^{-18}$ on $212{,}605$ simultaneous $1$ s epochs—overlapping the Paper-1-motivated $100$ ks comparison band ($2.1\text{--}12.0 \times 10^{-18}$) with an eight-pair distance ordering of Spearman $\rho = +0.927$ (nominal $p = 9.4\times 10^{-4}$; grouped and leave-one-clock controls remain weaker, so clock-specific and environmental systematics must be excluded by pre-registered replication; Paper 33, Step 181).
 
 TEP Axiom 2 states: "In local freely falling frames, physics reduces exactly to special relativity with invariant c." These experiments confirm this axiom—they cannot test whether synchronization is globally integrable.
 
 ### 3.2 What Redshift Tests Measure
 
-All gravitational redshift experiments measure the same fundamental quantity: the ratio of proper times at different gravitational potentials.
+Gravitational redshift and frequency-comparison experiments divide into three distinct observable classes: (i) local vertical redshift ratios within a single potential gradient, (ii) open-path long-baseline clock-frequency ratios across spatially separated laboratories, and (iii) closed-loop synchronization holonomy around non-trivial circuits ($b_1 \ge 1$). Local redshift experiments measure the ratio of proper times between two heights in a common gravitational potential:
 
-$$\frac{d\tau_1}{d\tau_2} = \sqrt{\frac{g_{00}(x_1)}{g_{00}(x_2)}} \approx 1 + \frac{\Phi_1 - \Phi_2}{c^2}$$
+$$\frac{d\tau_1}{d\tau_2} = \sqrt{\frac{\tilde{g}_{00}(x_1)}{\tilde{g}_{00}(x_2)}} \approx \frac{A(\phi_1)}{A(\phi_2)}\left(1 + \frac{\Phi_1 - \Phi_2}{c^2}\right)$$
 
-This ratio is:
+The conformal factor in this ratio is not an independent clock anomaly, because test bodies and clocks share the same lapse. In the static weak-field limit writing the matter-frame lapse $\tilde N\equiv\sqrt{-\tilde g_{00}}$, the free-fall acceleration is $\mathbf a_{\rm test} = -c^{2}\nabla\ln\tilde N$ while the clock-rate ratio is $d\tau_1/d\tau_2 \simeq \tilde N(\mathbf x_1)/\tilde N(\mathbf x_2)$, so the redshift between any two points equals the line integral of the acceleration measured along any connecting path, identically. Position invariance is therefore exact in any universal-coupling metric theory, TEP included. What redshift experiments constrain is the relation between the true lapse and the Newtonian potential inferred under a general-relativistic mass model — the screened-shear sector $S_\Sigma$ — rather than local position invariance itself (Paper 0, §7).
 
-- Gauge-invariant (independent of coordinate choice)
+Local redshift ratios confirm EEP and local Lorentz invariance, while open-path long-baseline frequency comparisons remain sensitive to conformal-sector environmental clock-rate differences and distance-structured spatial covariance ($A(\phi_1)/A(\phi_2)$). Neither class, however, measures:
 
-- Local (compares clocks at specific spacetime points)
+- Closed-loop synchronization integrability ($\oint_C \tilde{\sigma}$)
 
-- Common to all metric theories satisfying EEP
+- Path-dependence of clock transport around non-trivial loops ($b_1 \ge 1$)
 
-The experiments do not measure:
-
-- Absolute synchronization between distant clocks
-
-- Path-dependence of clock transport
-
-- Global integrability of the synchronization field
+- Non-exact disformal transport curvature ($B(\phi) \neq 0$)
 
 ### 3.3 The ACES Mission: A Missed Opportunity?
 
@@ -416,13 +414,13 @@ While ACES will achieve high precision, its two-way configuration makes it struc
 
 #### What They Cannot Test
 
-- Whether synchronization is globally integrable
+- Whether synchronization is globally integrable around closed loops ($b_1 \ge 1$)
 
-- Whether clock transport around closed loops accumulates holonomy
+- Whether clock transport around closed loops accumulates disformal holonomy
 
-- Whether the one-way speed of light is direction-independent
+- Whether one-way light transport exhibits path-dependent synchronization curvature
 
-- Any prediction that distinguishes GR from TEP
+- Closed-loop GR vs. TEP integrability predictions (whereas open-path long-baseline optical-clock comparisons remain sensitive to conformal-sector environmental rate structure and spatial covariance, as probed in Paper 33 Step 181)
 
 The gravitational redshift tests are triumphs of experimental physics. They confirm that gravity affects time—an insight that transformed the understanding of the universe. These experiments were not designed to probe global synchronization structure, and it would be unreasonable to criticize them for not testing something outside their scope. The point is that theories agreeing on local physics (like GR and TEP) do not directly probe the specific loop and correlation observables that differ between them in the regime considered here.
 
@@ -451,7 +449,7 @@ The experiment measures the proper time difference Δτ between clocks that sepa
 
 Crucially, the clocks return to their starting point. The measurement is of accumulated proper time around a closed loop, not of synchronization between spatially separated clocks.
 
-In the conformal limit ($B = 0$), TEP predicts identical proper time accumulation for any closed worldline, exactly recovering GR; in the presence of disformal structure, any residual departure is governed by the GR-subtracted closed-loop observable $H_{\rm resid}$. The Hafele-Keating result confirms that proper time depends on the worldline traversed—a prediction shared by GR, TEP, and all metric theories.
+At $B = 0$ in a static field the GR-subtracted closed-loop synchronization residual vanishes ($H_{\rm resid} = 0$); clock comparisons then differ from GR only through reciprocity-even lapse-rate factors, and any direction-odd or non-exact departure requires the disformal sector $B \neq 0$ or explicit time dependence. The Hafele-Keating result confirms that proper time depends on the worldline traversed—a prediction shared by GR, TEP, and all metric theories.
 
 #### The Closed-Loop Limitation
 
@@ -767,7 +765,7 @@ where b is the impact parameter, has been measured to constrain γ at the 10⁻�
 
 VLBI measures the differential arrival time of radio waves at widely separated antennas. The measurement is sensitive to the angular position of the source, which shifts due to gravitational light bending.
 
-Like Shapiro delay, this constrains the post-Newtonian gravitational/source-charge sector of the metric, but not synchronization structure; a pure conformal $A(\phi)$ does not introduce an additional null-trajectory bending term. The PPN γ parameter appears in the spatial part of the metric; synchronization holonomy arises from the temporal part.
+Like Shapiro delay, this constrains the post-Newtonian gravitational/source-charge sector of the metric in the strongly screened Solar-System regime, rather than distant synchronization integrability. Under the canonical $\sigma = 1$ Causal Area Reciprocity metric (Paper 0 §2.2, §7), the conformal spatial and temporal potentials match identically ($\Psi_{\rm sp} \equiv \Phi_{\rm dyn}$), enforcing linear $\gamma_{\rm PPN} = 1$ at $B_{\rm eff}=0$, while two-branch kinetic screening suppresses active Solar-System Temporal Shear to $y_{\rm tb}(1.6\,R_\odot) = 2.16\times 10^{-8}$ and dresses the disformal PPN shift to $\delta\gamma_{\rm disf} = +4.62\times 10^{-8} B_0 \ll 2.3\times 10^{-5}$. Synchronization holonomy and distributed clock-network spatial covariance remain unprobed by two-way and single-source deflection measurements.
 
 ### 5.3 The PPN Framework and Its Limitations
 
@@ -798,24 +796,24 @@ The PPN framework parameterizes the post-Newtonian limit under the assumption th
 
 - Environment-dependent screening of the scalar field gradient (Temporal Shear) is not parameterized by PPN γ, leaving the continuous transition from screened to active-shear regimes unconstrained
 
-In TEP, the matter metric is related to the gravitational metric by a disformal map g̃<sub>μν</sub> = A²(φ)g<sub>μν</sub> + B(φ)∇<sub>μ</sub>φ∇<sub>ν</sub>φ. The conformal factor A(φ) rescales the matter sector while preserving null cones; the disformal term B(φ) can tilt null cones and is strongly constrained by multi-messenger observations. Consequently, PPN light-propagation tests can leave room for clock-sector effects encoded in A(φ) and for loop/correlation observables that are not representable as a single γ parameter.
+In TEP, the matter metric is written in isotropic shorthand as $\tilde{g}_{\mu\nu} = A^2(\phi)g_{\mu\nu} + B_{\rm eff}\nabla_\mu\phi\nabla_\nu\phi$ and realized operatively on the canonical $\sigma = 1$ Causal Area Reciprocity branch as $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav})U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav})A_{\rm sp}^2(u_{\rm drift})\Pi_{\mu\nu} + B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi - (U\cdot\nabla\phi)^2 U_\mu U_\nu\bigr]$. Because $\Psi_{\rm sp} \equiv \Phi_{\rm dyn}$ at $B_{\rm eff}=0$, linear PPN $\gamma_{\rm PPN} - 1 \equiv 0$ holds identically in the conformal sector while two-branch kinetic screening suppresses Solar-System scalar gradients by $P_{,X}(\xi_{\rm conj}) \sim 4.6\times 10^7$; simultaneously, the fluctuation-dressed disformal coupling $B_{\rm eff}$ is suppressed by $Z(\xi_{\rm conj})^{-1}$. Consequently, Solar-System PPN light-propagation tests leave open distributed clock-sector covariance encoded in $A_{\rm loc}(u_{\rm grav})$, active unscreened galactic refraction ($g \ll g_t$, where $M_{\rm lens}/M_{\rm dyn} \equiv 1$), and closed-loop one-way holonomy observables.
 
 A further limitation concerns the environmental setting of PPN tests. The Cassini measurement was performed during solar conjunction, where signals passed through the Sun's deep gravitational potential. In TEP, such deep potential wells correspond to the screened regime: suppression of Temporal Shear (∇φ → 0) by environmental state and boundary conditions suppresses the active-gradient/source-charge response $S_\Sigma$; the conformal amplitude/clock response $S_A$ is a distinct projection of the same environmental state, while the Temporal Topology persists. The PPN constraint on γ therefore probes only the screened limit, where TEP predicts PPN consistency, and remains insensitive to the active-shear dilute regime where the field gradient recovers and large-scale structural effects originate.
 
 ### 5.4 The Conformal vs. Disformal Distinction
 
-In scalar-tensor theories, the physical matter metric can differ from the gravitational metric through conformal and disformal transformations, written in isotropic shorthand as (see §1.3 and Paper 0, §2.2 for the resolved preferred-foliation $(A_{\rm loc}, A_{\rm sp})$ decomposition):
+In scalar-tensor theories, the physical matter metric can differ from the gravitational metric through conformal and disformal transformations, written in isotropic shorthand as (see §1.3 and Paper 0, §2.2 for the canonical $\sigma = 1$ Causal Area Reciprocity $(A_{\rm loc}, A_{\rm sp})$ decomposition):
 
 $$\tilde{g}_{\mu\nu} = A^2(\phi)g_{\mu\nu} + B(\phi)\nabla_\mu\phi
 \nabla_\nu\phi$$
 
 where A(φ) is the conformal factor and B(φ) is the disformal factor.
 
-#### Conformal Transformations and Clock-Sector Structure
+#### Causal Area Reciprocity and Clock-Sector Structure
 
-Light propagation tests constrain the combination of conformal and disformal couplings that affects null geodesics. But conformal transformations preserve the null cone structure—light rays follow the same paths regardless of A(φ).
+Light propagation tests in the Solar System probe the high-gradient screened regime ($\xi \gg k^2/4$), where Causal Area Reciprocity ($\sigma = 1$, $\Psi_{\rm sp} \equiv \Phi_{\rm dyn}$) enforces linear $\gamma_{\rm PPN} = 1$ identically at $B_{\rm eff} = 0$ and kinetic screening suppresses active scalar refraction to $y_{\rm tb}(1.6\,R_\odot) = 2.16\times 10^{-8}$.
 
-In a two-metric framework, A(φ) can modify clock rates (and hence clock residual statistics) while remaining invisible to light-bending and Shapiro-delay measurements. By contrast, any disformal cone tilt sourced by B(φ) is directly constrained. Light-propagation tests therefore do not directly probe spatial clock-correlation structure or residual loop observables, even when they tightly bound B(φ).
+In a two-metric framework, time-dependent fluctuations of $A_{\rm loc}$ modulate distributed clock rates (and hence spatial clock-residual covariance $C_A(r)$) without violating screened Solar-System Shapiro-delay or VLBI deflection bounds, while unscreened galactic halos ($g \ll g_t$) exhibit full dynamical-equivalent lensing ($M_{\rm lens}/M_{\rm dyn} \equiv 1$). Any residual disformal cone tilt sourced by $B_{\rm eff}$ is dressed by the kinetic stiffness $Z(\xi) = 1 + k\sqrt{\xi} + 2\xi$, satisfying Cassini and GW170817 at canonical $B_0 = +1$. Two-way and single-epoch PPN light-propagation tests therefore do not probe spatial clock-correlation structure or closed-loop one-way holonomy.
 
 ### 5.5 Summary: Constraining a Different Sector
 
@@ -833,7 +831,7 @@ In a two-metric framework, A(φ) can modify clock rates (and hence clock residua
 
 #### What They Cannot Test
 
-- Conformal coupling to matter/clocks (preserves null cone)
+- Clock-network spatial covariance in $A_{\rm loc}$ (unprobed by screened two-way PPN $\gamma_{\rm PPN}=1$ tests)
 
 - Synchronization structure (requires one-way measurements)
 
@@ -885,7 +883,7 @@ The measurement constrains the differential propagation speed—how much faster 
 
 ##### 6.2.1 Conformal Transformations and Single-Path Cancellation
 
-Understanding why GW170817 does not directly constrain TEP's conformal sector requires examining the two-metric structure explicitly. The following conformal derivation presents the canonical isotropic shorthand for the common-mode cancellation; the operative Paper 0 (v0.16) realization is the resolved $(A_{\rm loc}, A_{\rm sp})$ preferred-foliation tensor branch (§2.1, §6.3.1), on which electromagnetic waves and transverse-traceless gravitons share the identical principal wave operator $\Box_{\rm TEP} \equiv -(N_{\rm TEP}c)^{-2}\partial_t^2 + A_{\rm sp}^{-2}(t,\mathbf{x})\gamma^{kl}\partial_k\partial_l$ at $B = 0$, enforcing $c_{\rm GW}(t,\mathbf{x}) = c_\gamma(t,\mathbf{x})$ at every spacetime event.
+Understanding why GW170817 does not directly constrain TEP's conformal sector requires examining the two-metric structure explicitly. The following conformal derivation presents the canonical isotropic shorthand for the common-mode cancellation; the operative Paper 0 (v0.19) realization is the resolved $\sigma=1$ reciprocal $(A_{\rm loc}, A_{\rm sp})$ Causal Area Reciprocity tensor branch (§2.1, §6.3.1), on which electromagnetic waves and transverse-traceless gravitons share the identical principal wave operator $\Box_{\rm TEP} \equiv -(N_{\rm TEP}c)^{-2}\partial_t^2 + A_{\rm loc}^2(u_{\rm grav}(\mathbf{x}))A_{\rm sp}^{-2}(t,\mathbf{x})\gamma^{kl}\partial_k\partial_l$ at $B = 0$ (which equals $A_{\rm loc}^2 A_{\rm sp}^{-2}$ times Paper 0's normalized representation $\Box_{\rm TEP} = -(N_{\rm GR}F_{\rm TT}c)^{-2}\partial_t^2 + \gamma^{kl}\partial_k\partial_l$ with $F_{\rm TT}=A_{\rm loc}^2/A_{\rm sp}$, sharing the identical characteristic cone $c_{\rm eff} = c N_{\rm GR} A_{\rm loc}^2/A_{\rm sp}$ and differing only by an overall conformal prefactor), enforcing $c_{\rm GW}(t,\mathbf{x}) = c_\gamma(t,\mathbf{x})$ at every spacetime event.
 
 #### The Two-Metric Structure (Isotropic Conformal–Disformal Shorthand and Resolved Foliation)
 
@@ -899,7 +897,7 @@ In the canonical Einstein-frame shorthand, gravitational waves propagate on null
 Electromagnetic / matter metric (Jordan frame):
 
 $$g_{\mu\nu}^{\text{EM}} = A^2(\phi) g_{\mu\nu}^{\text{GW}} + B(\phi) \nabla_\mu\phi \nabla_\nu\phi$$
-Photons propagate on null geodesics of $\tilde{g}_{\mu\nu}$. In the resolved preferred-foliation decomposition of Paper 0 (§2.2, Step 80), $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav})U_\mu U_\nu + A_{\rm sp}^2(u_{\rm drift})\Pi_{\mu\nu} + B(\phi)\Pi_\mu^\alpha\Pi_\nu^\beta\nabla_\alpha\phi\nabla_\beta\phi$, where both photons and TT gravitons propagate on the shared temporal-lapse cone with local coordinate speed $c_{\rm eff}(t,\mathbf{x}) = c\,N_{\rm TEP}(\mathbf{x})/A_{\rm sp}(t,\mathbf{x})$ when $B(\phi)=0$.
+Photons propagate on null geodesics of $\tilde{g}_{\mu\nu}$. In the canonical Causal Area Reciprocity decomposition of Paper 0 (§2.2), $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav})U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav})A_{\rm sp}^2(u_{\rm drift})\Pi_{\mu\nu} + B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi - (U\cdot\nabla\phi)^2 U_\mu U_\nu\bigr]$, where both photons and TT gravitons propagate on the shared cone ($F_{\rm TT}=A_{\rm loc}^2/A_{\rm sp}$) with local coordinate speed $c_{\rm eff}(t,\mathbf{x}) = c\,N_{\rm GR}(\mathbf{x})A_{\rm loc}^2(\mathbf{x})/A_{\rm sp}(t,\mathbf{x})$ when $B_{\rm eff}=0$.
 
 The conformal factor A(φ) = exp(β<sub>A</sub>φ/M<sub>Pl</sub>) rescales the clock rate uniformly, while the disformal factor B(φ) introduces direction-dependent light-cone modifications between the two sectors.
 
@@ -985,9 +983,9 @@ To constrain clock-sector structure (including spatial correlations) and to test
 
 ##### 6.3.1 Multipath Configurations
 
-Gravitational lensing produces multiple images that traverse different paths through the scalar field. Under isotropic conformal rescaling $\tilde g_{\mu\nu}=A^2(\phi)g_{\mu\nu}$, where spatial rulers stretch by $A^2(\phi)$ alongside clocks, $A^2(\phi(x))$ cancels out of $d\tilde s^2=0$ at every intermediate point along the ray (Paper 19, Step 56), leaving only the Planck-suppressed scalar stress tensor ($\kappa_\phi\simeq6.5\times10^{-6}$ on the selected two-branch sector; Paper 19, Step 64). Under the unstretched-space temporal metric $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}$ ($U_\mu\equiv-\nabla_\mu\bar\phi/\sqrt{2\bar X}$) — where the $(3+1)$ ADM spacetime lapse rescales as $N_{\rm TEP}(x)=A(\phi(x))N_{\rm GR}(x)$ while the spatial 3-metric $\gamma_{ij}$ remains unstretched — intermediate clock rates between source and observer do not cancel: every point $x$ along the ray contributes its local temporal depth $-\beta_A u_{\rm grav}(x)$ directly to the refractive index $n(x)\simeq1-2\Phi_N(x)/c^2-\beta_A u_{\rm grav}(x)$, reproducing the non-baryonic Fermat delay and arrival order of SN Refsdal ($+330.9$ d sheet, $+221.6$–$443.2$ d 3-D ray; Paper 19, Step 64) and the Bullet Cluster galaxy-peak convergence (Paper 4, Step 02) from baryons and the selected two-branch action $P_{,X}=k\sqrt\xi+2\xi$, while preserving $c_{\rm GW}=c_\gamma$ identically on the shared temporal-lapse cone.
+Gravitational lensing produces multiple images that traverse different paths through the scalar field. Under isotropic conformal rescaling $\tilde g_{\mu\nu}=A^2(\phi)g_{\mu\nu}$, where spatial rulers stretch by $A^2(\phi)$ alongside clocks, $A^2(\phi(x))$ cancels out of $d\tilde s^2=0$ at every intermediate point along the ray (Paper 19), leaving only the Planck-suppressed scalar stress tensor ($\kappa_\phi\simeq6.5\times10^{-6}$ on the selected two-branch sector; Paper 19). Under the canonical $\sigma=1$ reciprocal light-cone metric $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}$ ($U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$) — where the $(3+1)$ ADM spacetime lapse rescales as $N_{\rm TEP}(x)=A_{\rm loc}(u_{\rm grav}(x))N_{\rm GR}(x)$ and the reciprocal spatial 3-metric $\tilde\gamma_{ij}=A_{\rm loc}^{-2}(u_{\rm grav})\gamma_{ij}$ enforces $\Psi_{\rm sp}\equiv\Phi_{\rm dyn}$ — intermediate clock rates between source and observer do not cancel: every point $x$ along the ray contributes its local temporal depth $-2\beta_A u_{\rm grav}(x)$ directly to the refractive index $n(x)\simeq 1-2\Phi_N(x)/c^2-2\beta_A u_{\rm grav}(x)=1-2\Phi_{\rm dyn}(x)/c^2$ ($M_{\rm lens}/M_{\rm dyn}\equiv 1$, zero gravitational slip $\gamma_{\rm SMP} \equiv 1$), giving the scalar potential contribution at the supplied Refsdal image positions (+330.9 d on the canonical $\sigma=1$ sheet normalization and +443.2 d on the $\sigma=1$ ray normalization; Paper 19), reproducing Paper 0's complete dipole-invariant Fermat strong-lens delay closures on SN Refsdal ($+367.16$ d at $H_0^{\rm TEP}=66.70$ vs. $+376.0\pm5.6$ d observed) and SN 2025wny ($-65.02$ d vs. $-65.7\pm3.5$ d observed; Papers 0, 19), and reproducing the Bullet Cluster convergence peaks (Paper 4) from baryons and the selected two-branch action $P_{,X}=k\sqrt\xi+2\xi$, while preserving $c_{\rm GW}=c_\gamma$ identically on the shared temporal-lapse cone.
 
-Under the unstretched-space temporal metric, TEP's multipath signature combines baryon-sourced intermediate temporal refraction ($\Phi_{\rm lens} = \Phi_N + \frac{1}{2}c^2\beta_A u_{\rm grav}$) with a testable post-Newtonian slip between dynamical and lensing mass inferences ($M_{\rm dyn} > M_{\rm lens}^{\rm u.s.}$ in unscreened low-acceleration environments where $\gamma_{\rm SMP} = 1/(1+2\beta_A^2 y_{\rm eff}) &lt; 1$; Paper 0 Step 80, Paper 19).
+At the strong-field compact-object frontier, the same $\sigma = 1$ Causal Area Reciprocity identity closes asymmetric pulsar–white dwarf dipole radiation and triple-system Strong Equivalence Principle bounds (Paper 0 §7). Because the matter variation with respect to $u_{\rm grav}$ satisfies $q_{\rm scalar} - m_{\rm Tolman} = 3 A^{1-3\sigma} p_t (\sigma - 1) \equiv 0$ identically at $\sigma = +1$, relativistic TOV neutron stars and white dwarfs carry zero unscreened Brans–Dicke sensitivity mismatch ($|1 - d\ln M_{\rm ADM}/d\ln A|_{N_b}| \lesssim 10^{-12}$, with two-branch interior backreaction bounded to $|\delta s_{\rm inhom}| \le 6.53\times 10^{-15}$). Across PSR J1738+0333, PSR J0348+0432, PSR J0737-3039, and PSR J0437-4715, transmitted dipole scalar charges clear observational $\dot{P}_b$ bounds by $54.7\times$ to $542.4\times$ on the conservative $\lambda_{\rm Cassini}$ branch ($9.17\times 10^5\times$ to $9.10\times 10^6\times$ on $\lambda_{\rm ref}$), while the PSR J0337+1715 hierarchical triple-pulsar SEP limit ($|\Delta| &lt; 2.6\times 10^{-6}$) is satisfied with a $9.15\times 10^9\times$ margin.
 
 ##### 6.3.2 Statistical Correlations
 
@@ -1188,7 +1186,7 @@ The discriminating tests that follow involve several key quantities from the TEP
 | Symbol | Definition | Role in Discrimination |
 |---|---|---|
 | $C_A(x,x')$ | Covariance of conformal-factor fluctuations: $\langle \delta\ln A(x) \, \delta\ln A(x') \rangle$ | Characterizes spatial correlations in clock residuals; measured through GNSS and optical clock networks |
-| $\lambda_T$ | Temporal Topology correlation length (characteristic scale of $C_A$ decay with distance) | Empirical span across GNSS constellation products: $10^3$–$10^4$ km (e.g. $L_c \approx 4{,}200$ km in GPS, $1{,}862 \pm 112$ km in MGEX); empirical span bounds cross-network consistency outside 500–20,000 km |
+| $\lambda_T$ | Temporal Topology correlation length (characteristic scale of $C_A$ decay with distance) | Empirical span across GNSS constellation products: $10^3$–$10^4$ km (e.g. $L_c \approx 4{,}200$ km in GPS, $1{,}925 \pm 123$ km in MGEX); empirical span bounds cross-network consistency outside 500–20,000 km |
 | $\kappa_X$ | Observable response coefficient for measurement channel $X$ | Relates field fluctuations to observable residuals; distinguishes channel-specific sensitivity from microscopic coupling |
 
 The correlation function $C_A$ and its characteristic scale $\lambda_T$ are central to conformal-sector predictions. The response coefficients $\kappa_X$ parameterize how each experimental channel (clocks, interferometers, propagation) couples to the underlying field structure.
@@ -1209,6 +1207,8 @@ The Raw Loop Holonomy is the directional difference of the sum of intervals arou
 
 $$H_{\rm raw} \equiv \oint_{\circlearrowright} \Delta_{ij} - \oint_{\circlearrowleft} \Delta_{ji} = (\Delta_{AB} + \Delta_{BC} + \Delta_{CA}) - (\Delta_{AC} + \Delta_{CB} + \Delta_{BA})$$
 
+Because a time-reversal-odd circulation flips sign under loop reversal ($H_{\circlearrowleft} = -H_{\circlearrowright}$), this counter-propagating difference estimator yields twice the single-orientation circulation: $H_{\rm resid} = H_{\circlearrowright} - H_{\circlearrowleft} = 2 H_{\circlearrowright}$. Throughout Sections 8.2, 8.7, and 8.8, both the single-orientation circulation $H_{\circlearrowright}$ and the operational direction-reversed difference $H_{\rm resid} = 2 H_{\circlearrowright}$ are reported explicitly on the exact proposed geometry (`results/meo_holonomy_benchmarks.json`).
+
 **Critical Analysis:**
 
 #### Decomposition, Invariance, and Clock Drift
@@ -1216,7 +1216,7 @@ $$H_{\rm raw} \equiv \oint_{\circlearrowright} \Delta_{ij} - \oint_{\circlearrow
 1. Invariance to Constant Clock Offsets: Let each clock have a constant offset $\delta_i$ from coordinate time: $\tau_i(t) = t + \delta_i$. The term $\delta_i$ appears in one emission and one reception term in each direction. In $\circlearrowright$: $(\delta_B - \delta_A) + (\delta_C - \delta_B) + (\delta_A - \delta_C) = 0$. 
 Thus, $H_{\rm raw}$ is strictly invariant to constant clock synchronization errors.
 
-2. Clock Drift and Rate Variations: If clocks exhibit fractional frequency drifts or linear rates $\dot{\delta}_i \equiv d_i$, the uncancelled residual depends on link asymmetry and loop transit time $T_{\rm loop} \approx 0.5$ s. Over characteristic link durations $\Delta t_{\rm link} \sim 0.05$–$0.1$ s, optical lattice clocks with fractional instability $d \sim 10^{-18}$ contribute an uncancelled drift residual $H_{\rm drift} \sim d \cdot \Delta t_{\rm link} \sim 0.1$–$0.5$ as.
+2. Clock Drift and Rate Variations: If clocks exhibit fractional frequency drifts or linear rates $\dot{\delta}_i \equiv d_i$, the uncancelled residual depends on link asymmetry and the six-link round-circuit duration $T_{\rm loop} = 0.274\text{--}0.290$ s for the 20,000 km MEO triangle ($1{,}000\text{--}3{,}000$ km ground baseline; single-orientation duration $0.137\text{--}0.145$ s). Over characteristic slant-link durations $\Delta t_{\rm link} \approx 0.067$ s, optical lattice clocks with fractional instability $d \sim 10^{-18}$ contribute an uncancelled drift residual $H_{\rm drift} \sim d \cdot \Delta t_{\rm link} \sim 0.07\text{--}0.3$ as.
 
 3. Decomposition: The observable decomposes into physical, systematic, and drift terms:
 
@@ -1286,7 +1286,7 @@ Residual Holonomy (TEP target):
 
 - Geometry: Optimized by large vertical or orbital loops sampling field gradients
 
-- Magnitude: The repaired conditional benchmark (Paper 0, Appendix E, R6) is $|H_{\rm resid}| \approx 4.33\times10^{-13}$ s per loop ($\sim 1.44\times10^{-12}$ fractional over a 0.3 s loop) at the stated reduced normalization $B_0 = +1$; the $10^{-18}$–$10^{-16}$ fractional window is the design sensitivity target and the common-action normalization remains to be derived
+- *Magnitude:* Evaluating Paper 0's converged reduced-connection diagnostic (Appendix E, R6; `scripts/compute_meo_holonomy_benchmarks.py`) on the proposed 20,000 km MEO geometry ($1{,}000\text{--}3{,}000$ km ground arc) yields an unscreened reduced-connection reference $|H_{\circlearrowright}| = 9.16\times 10^{-14}$ to $8.08\times 10^{-13}$ s and a direction-reversed estimator reference $|H_{\rm resid}| = 2|H_{\circlearrowright}| = 1.83\times 10^{-13}$ to $1.62\times 10^{-12}$ s ($T_{\rm loop} = 0.274\text{--}0.290$ s) at $B_0 = +1$ (for comparison, Paper 0's 2,000 km / $60^\circ$ R6 reference loop gives $|H_{\circlearrowright}| = 4.33\times 10^{-13}$ s and $|H_{\rm resid}| = 8.66\times 10^{-13}$ s over $T_{\rm loop} = 0.102$ s). Under Paper 0's kinetically dressed disformal EFT closure ($\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91$ meV, $B_{\rm eff}(u_{\rm grav},\xi_{\rm grav}) = (\Lambda_T^4 Z(\xi_{\rm grav}))^{-1} B_0 b(u_{\rm grav})$ with two-branch fluctuation stiffness $Z(\xi) = 1 + k\sqrt{\xi} + 2\xi$), canonical $B_0 = +1$ clears ray-integrated Cassini Doppler at $1.6\,R_\odot$ by $498\times$ ($\delta\gamma_{\rm disf} = +4.62\times 10^{-8}$, $B_0 \le 498.3$), Cassini Shapiro by $18.1\times$ ($B_0 \le 18.1$), Solar-circle GW170817 ($B_0 \le 2.76$), and 40 Mpc two-halo GW170817 ($B_0 \le 86.6$), while predicting a direct $Z(\xi)$-dressed Gauss-flux-gradient benchmark holonomy $|H_{\circlearrowright}| = 1.27\times 10^{-20}$ s ($|H_{\rm resid}| = 2.54\times 10^{-20}$ s; algebraic-depth-proxy diagnostic $3.66\times 10^{-20}$ s / $7.32\times 10^{-20}$ s) on the 2,000 km / $60^\circ$ reference loop and $|H_{\circlearrowright}| = 5.66\times 10^{-21}$ to $4.90\times 10^{-20}$ s ($|H_{\rm resid}| = 1.13\times 10^{-20}$ to $9.80\times 10^{-20}$ s) across the 20,000 km MEO $1{,}000\text{--}3{,}000$ km triangles (whereas an undressed $Z=1$ control capped by Cassini Doppler at $B_0 \le 1.85\times 10^{-5}$ gives $|H_{\circlearrowright}| \le 8.01\times 10^{-18}$ s and $|H_{\rm resid}| \le 3.39\times 10^{-18}$ to $2.99\times 10^{-17}$ s across the MEO triangles). Direction-reversed $\mathrm{CW} - \mathrm{CCW}$ loop differencing is therefore essential to cancel common-mode link delays and Sagnac systematics. Paper 16's artifact-excluded J0437 phase-closure detection is a distinct single-sightline observable, not a continuous nanosecond delay claim; its transfer calibration and independent replication remain open, so the direct $10^{-18}\text{--}10^{-20}$ optical-clock test remains necessary
 
 The numerical values quoted below are order-of-magnitude forecasts intended to clarify the experimental scale. In practice, the effective Sagnac term and the achievable subtraction residual depend on loop geometry, ephemerides and Earth-orientation modeling, link non-reciprocity control, and the time-transfer calibration strategy.
 
@@ -1306,21 +1306,22 @@ Configure stations A and B on the ground separated by 1000–3000 km, with a Med
 
 - Implementation: Two-way optical time transfer (TWTTFT) links combined with one-way analysis.
 
-This configuration maximizes sensitivity to the disformal coupling $B(\phi)$. The canonical admissible-branch prediction (Paper 0, Appendix E, R6; schematic Earth triangle) is $|H_{\rm resid}| \approx 4.33\times10^{-13}$ s per loop ($\sim 1.44\times10^{-12}$ fractional) at the stated reduced normalization $B_0 = +1$. It is a strong forward transport benchmark; the common-action normalization remains to be derived before treating it as an absolute prediction.
+This configuration maximizes sensitivity to the disformal coupling $B(\phi)$. Evaluating Paper 0's converged reduced-connection diagnostic (Appendix E, R6) directly on this 20,000 km MEO geometry yields a single-orientation circulation $|H_{\circlearrowright}| = 9.16\times 10^{-14}$ s ($1{,}000$ km arc), $3.64\times 10^{-13}$ s ($2{,}000$ km arc), and $8.08\times 10^{-13}$ s ($3{,}000$ km arc), corresponding under the direction-reversed difference estimator $H_{\rm resid} = H_{\circlearrowright} - H_{\circlearrowleft} = 2 H_{\circlearrowright}$ to $|H_{\rm resid}| = 1.83\times 10^{-13}$ s, $7.27\times 10^{-13}$ s, and $1.62\times 10^{-12}$ s ($6.69\times 10^{-13}$, $2.58\times 10^{-12}$, and $5.57\times 10^{-12}$ fractional over $T_{\rm loop} = 0.274\text{--}0.290$ s) at the conditional reduced normalization $B_0^{\rm R6} = +1$ (compared with $|H_{\circlearrowright}| = 4.33\times 10^{-13}$ s / $|H_{\rm resid}| = 8.66\times 10^{-13}$ s on Paper 0's 2,000 km / $60^\circ$ reference geometry). The R6 curve is a conditional reduced-connection sensitivity benchmark; by contrast, Paper 0's direct $Z(\xi)^{-1}$-dressed two-branch evaluation (Appendix E, R22) using the Gauss-flux gradient with a conditional local depth-proxy envelope gives $|H_{\circlearrowright}| = 5.66\times 10^{-21}$, $2.23\times 10^{-20}$, and $4.90\times 10^{-20}$ s and direction-reversed $|H_{\rm resid}| = 1.13\times 10^{-20}$, $4.46\times 10^{-20}$, and $9.80\times 10^{-20}$ s ($0.011$, $0.045$, and $0.098$ as; $4.13\times 10^{-20}$, $1.58\times 10^{-19}$, and $3.38\times 10^{-19}$ fractional) across the same 1,000, 2,000, and 3,000 km MEO triangles at $B_0 = +1$ (while the $Z(\xi)^{-1}$ factor remains a specific kinetically dressed EFT benchmark pending classical metric-level matching).
 
 #### Numerical Predictions for MEO Configuration
 
-For a ground-MEO triangle (effective loop duration $T_{loop} \approx 0.4$–0.5 s, including both directions in $H_{raw}$):
+For the proposed ground–MEO triangle (20,000 km satellite altitude, 1,000–3,000 km ground surface arc; exact six-link round-circuit duration $T_{\rm loop} = 0.274\text{--}0.290$ s for both directions in $H_{\rm raw}$, computed in `results/meo_holonomy_benchmarks.json`):
 
 | Parameter | Value | Derivation |
 |---|---|---|
-| Loop time $T_{loop}$ | 0.5 s | Total path length ~120,000–150,000 km (six one-way links in $H_{raw}$) |
+| Loop time $T_{\rm loop}$ (six links) | 0.274–0.290 s | Exact six-link path length 82,103–86,922 km (single-orientation loop 41,052–43,461 km, 0.137–0.145 s; slant legs 20,026–20,230 km) |
 | Sagnac contribution | Order 10–100 ns | Large enclosed area; dominant background (configuration-dependent) |
-| Residual holonomy $H_{\rm resid}$ | $\approx 4.33\times10^{5}$ as at $B_0 = +1$ | Paper 0 Appendix E, R6: repaired conditional $|H_{\rm resid}| \approx 4.33\times10^{-13}$ s per loop at the stated reduced normalization; model- and geometry-dependent |
+| Residual holonomy $|H_{\rm resid}|$ ($H_{\circlearrowright} - H_{\circlearrowleft}$) | $0.011\text{--}0.098$ as on 20,000 km MEO at $Z$-dressed $B_0 = +1$ ($1.13\times 10^{-20}\text{--}9.80\times 10^{-20}$ s, $4.13\times 10^{-20}\text{--}3.38\times 10^{-19}$ fractional; $0.025$ as / $2.54\times 10^{-20}$ s on 2,000 km / $60^\circ$ reference loop; algebraic-depth-proxy MEO diagnostic $0.032\text{--}0.279$ as / $1.18\times 10^{-19}\text{--}9.63\times 10^{-19}$ fractional; $3.39\text{--}29.9$ as undressed Cassini-capped R6; $1.83\times 10^{5}\text{--}1.62\times 10^{6}$ as unscreened R6 reference) | Paper 0 direct $Z(\xi)^{-1}$-dressed two-branch evaluation with Gauss-flux gradient with a local depth-proxy envelope ($B_0 = +1$ admissible, $Z(\xi) = 1 + k\sqrt{\xi} + 2\xi$) vs conditional R6 reduced-connection reference on 20,000 km MEO |
 | Required clock stability | $10^{-18}$ | State-of-the-art optical lattice clocks |
 | Detection threshold | Order 102 as | Single-loop absolute threshold set by subtraction residuals and link non-reciprocity (configuration-dependent) |
+| Undressed null reach on $B_0$ | $B_0 \le 6.19\times 10^{-5}$ (3,000 km arc); $1.38\times 10^{-4}$ and $5.46\times 10^{-4}$ (2,000 and 1,000 km arcs) | A 100 as null on the direction-reversed estimator bounds the undressed reduced normalization at $10^{-16}\ {\rm s}/|H_{\rm resid}|$ — within a factor of four of the Cassini ceiling $B_0 \le 1.85\times 10^{-5}$ from a single terrestrial loop |
 
-Feasibility status: At the stated reduced normalization ($B_0 = +1$), the repaired conditional result $|H_{\rm resid}| \approx 4.33\times10^{-13}$ s $\approx 4.33\times10^{5}$ as lies above the current single-loop subtraction residual ($\sim 10^2$ as). A measurement or null first tests this reduced transport benchmark and its normalization; the $0.5$–$50$ as sensitivity band remains useful for the common-action completion.
+Feasibility status: While an unscreened reduced-connection benchmark at $B_0 = +1$ ($1.83\times 10^{5}$ to $1.62\times 10^{6}$ as) would exceed single-loop $\sim 10^2$ as Sagnac subtraction residuals, Paper 0's kinetically dressed disformal benchmark ($Z(\xi) = 1 + k\sqrt{\xi} + 2\xi$, keeping canonical $B_0 = +1$ Cassini- and GW170817-safe) places the Gauss-flux-gradient 20,000 km MEO benchmark at $0.011\text{--}0.098$ as ($4.13\times 10^{-20}$ to $3.38\times 10^{-19}$ fractional; $0.025$ as / $2.54\times 10^{-20}$ s on the 2,000 km reference loop; algebraic-depth-proxy diagnostic $0.032\text{--}0.279$ as on MEO and $0.073$ as on the reference loop; $\le 3.39\text{--}29.9$ as under the undressed Cassini ceiling). Because the 1,000–2,000 km arcs lie below and the 3,000 km arc sits near Paper 0's $\sim 8\times 10^{-19}$ RSS systematic floor, direction-reversed $\mathrm{CW} - \mathrm{CCW}$ counter-propagating loop differencing, multi-triangle differential geometry, and an explicit moving-link dynamic Sagnac/aberration residual model over the $0.274\text{--}0.290$ s six-link transit are mandatory before claiming detection reach at $B_0 = +1$.
 
 ##### 8.2.4 Explicit Error Budget
 
@@ -1334,7 +1335,7 @@ The experimental design relies on precise modeling to isolate the TEP residual. 
 | Polar motion | 0.5 ns | Order 102–103 as (after modeling) | IERS polar motion parameters |
 | Geodetic effects | 0.1 ns | Order 102–103 as (after modeling) | ITRF reference frame |
 | Clock drift & instability | 0.1–0.5 as | ~0.1 as | Continuous optical lattice frequency tracking ($10^{-18}$ stability) |
-| TEP signal | $\approx 6\times10^{5}$ as at $B_0 = +1$ (linear in $|B_0|$) | Signal of Interest | Single-loop subtraction suffices at canonical normalization |
+| TEP signal (direction-reversed $H_{\rm resid}$) | $0.011\text{--}0.098$ as on 20,000 km MEO at $Z$-dressed $B_0 = +1$ ($0.025$ as on 2,000 km reference loop; algebraic-depth-proxy diagnostic $0.032\text{--}0.279$ as MEO / $0.073$ as reference; $3.39\text{--}29.9$ as undressed Cassini ceiling; $1.83\times 10^{5}\text{--}1.62\times 10^{6}$ as unscreened R6 reference) | Kinetically dressed disformal benchmark (Paper 0 R22) | Direction-reversed $\mathrm{CW} - \mathrm{CCW}$ loop differencing + differential multi-triangle geometry + moving-link dynamic Sagnac/aberration model required |
 
 Challenge: Absolute Sagnac subtraction is ultimately limited by geodetic and dynamical modeling (satellite orbits, Earth rotation, and link calibration). Detecting sub-femtosecond residuals therefore requires differential strategies (comparing loops with different field-gradient sensitivities but similar Sagnac projections) rather than relying solely on absolute subtraction. Feasibility depends on achieving the required link precision and systematic control.
 
@@ -1558,23 +1559,23 @@ Several projects are developing continental-scale optical clock networks:
 
 - Proposed intercontinental optical links
 
-##### 8.5.2 TEP Sensitivity: Two Phases
+##### 8.5.2 TEP Sensitivity: Two Distinct Roles
 
-Phase I: Distance Correlations. Optical clocks achieve $10^{-18}$ stability, potentially sensitive to distance-dependent correlations at the $\delta\tau/\tau \sim 10^{-18}$ level over 1000 km baselines.
+Role I: Open-Path Conformal Mapping (Distance Correlations and Environmental Screening). As established in Section 3.1.3, active two-way fiber noise cancellation removes propagation-path noise without cancelling endpoint proper-frequency differences $\nu_2/\nu_1 = A(\phi_2)/A(\phi_1)$. Continental fiber links (including open $b_1 = 0$ star-tree topologies such as the European NPL–SYRTE–PTB–INRIM network analyzed in Paper 33 Step 181) directly test the conformal-sector spatial covariance at the $\delta\tau/\tau \sim 10^{-18}$ level over 700–1,000 km baselines, while deploying transportable clocks across altitude/density steps (sea level vs. mountain vs. LEO) maps the environmental screening profile $\phi(x)$ where ambient acceleration crosses $g_t/G$.
 
-Phase II: Environmental Screening Maps. TEP predicts that the incremental shear response $\phi(x)$ is suppressed where the ambient acceleration is high (enclosed $M/r^2 \gtrsim g_t/G$). Comparing clocks at different altitudes (sea level vs mountain vs LEO) allows mapping the screening profile. After subtracting GR redshift, TEP predicts residual frequency shifts of $10^{-19}$–$10^{-18}$ over tens of kilometers for a screening length $\lambda_{scr} \sim 10$ km.
+Role II: Closed-Loop Synchronization Holonomy ($b_1 \ge 1$). Testing non-exact disformal transport requires closing the network topology into a physical loop with directional one-way links so that $\oint_C \tilde{\sigma}$ does not vanish identically by tree topology ($b_1 = 0$).
 
 ##### 8.5.3 Critical Design Considerations
 
-To test TEP, optical clock networks must:
+To test both sectors cleanly, optical clock networks must:
 
-- Use one-way comparisons (not just common-mode rejection)
+- Separate open-path frequency-ratio campaigns (probing conformal spatial covariance and altitude screening with pre-registered clock-systematic controls) from closed-loop ($b_1 \ge 1$) one-way circuits (probing disformal holonomy)
 
 - Span continental-to-global baselines (order 10<sup>3</sup>–10<sup>4</sup> km)
 
-- Operate continuously to detect temporal variations
+- Operate continuously with simultaneous common-epoch comparison across multiple co-located and remote clock pairs
 
-- Deploy transportable clocks to varying environments (density/altitude) to test screening
+- Deploy transportable clocks to varying environments (density/altitude) to map screening directly
 
 ### 8.6 Matter-Wave Interferometry
 
@@ -1595,9 +1596,9 @@ To ensure falsifiability, TEP makes specific numerical predictions for each prop
 | Observable | TEP Prediction | Derivation | Falsification Criterion |
 |---|---|---|---|
 | Correlation length λ | 1,000–10,000 km | Temporal Topology transition radius $R_T(M_\oplus) \approx 4{,}150$ km ($\rho_T \approx 20\text{ g/cm}^3$) and empirical GNSS span ($1{,}050$–$4{,}350$ km) | &lt; 500 km or > 20,000 km (excludes empirical cross-network consistency) |
-| Residual holonomy Hresid | $|H_{\rm resid}| \approx 4.33\times10^{-13}$ s $\approx 4.33\times10^{5}$ as per loop ($B_0 = +1$, repaired Paper 0 R6) | Admissible-branch non-exact disformal transport; linear in $|B_0|$; sign flips under loop reversal; conformal-only limit returns exactly zero | Null at 100 as bounds $|B_0| \lesssim 1.7\times10^{-4}$; null at $10^{-18}$ fractional bounds $|B_0| \lesssim 5\times10^{-7}$ |
+| Residual holonomy $|H_{\rm resid}|$ ($H_{\circlearrowright} - H_{\circlearrowleft}$) | $1.13\times 10^{-20}\text{--}9.80\times 10^{-20}$ s ($0.011\text{--}0.098$ as, $4.13\times 10^{-20}\text{--}3.38\times 10^{-19}$ fractional) on 20,000 km MEO at $Z$-dressed $B_0 = +1$ ($2.54\times 10^{-20}$ s / $0.025$ as on 2,000 km reference loop; algebraic-depth-proxy diagnostic $7.32\times 10^{-20}$ s; $\le 3.39\text{--}29.9$ as undressed Cassini-capped MEO; $1.83\times 10^{5}\text{--}1.62\times 10^{6}$ as unscreened R6 reference) | Paper 0 kinetically dressed disformal EFT benchmark ($Z(\xi) = 1 + k\sqrt{\xi} + 2\xi$, $B_0 = +1$ admissible, Gauss-flux gradient with a local depth-proxy envelope); direction-reversed $\mathrm{CW} - \mathrm{CCW}$ loop difference flips sign under orientation reversal and vanishes at $B_0 = 0$ | Direction-reversed $\mathrm{CW} - \mathrm{CCW}$ optical loop null at $10^{-18}\text{--}10^{-20}$ fractional ($|H_{\rm resid}|/T_{\rm loop}$), combined with a moving-link dynamic Sagnac/aberration model, tests canonical $B_0 = \mathcal{O}(1)$ kinetic dressing without violating Cassini or GW170817 |
 | Interplanetary Closed-Loop Residual | 0.1–10 ps (AU-scale loop) | Direction-reversed loop: $H_{\rm AU,resid} = H_{\rm AU,raw} - H_{\rm AU,GR}$ | |HAU,resid| &lt; 0.01 ps after GR subtraction |
-| Anisotropy ratio (EW/NS) | 1.5–3.0 | Phenomenological hypothesis: kinematic coupling to CMB motion ($v \sim 369$ km/s); pending derived microphysics | Ratio &lt; 1.2 or > 5.0 |
+| EW/NS anisotropy (Paper 2 network) | Spherical-horizon ensemble prediction 2.02; observed pooled ratio 2.16 | Fixed station geometry and a matched estimator; separate tests for distance and time dependence | Compare with dependence-aware uncertainty in the same geometry |
 | Orbital coupling | |r| > 0.5 with orbital velocity | Phenomenological hypothesis: velocity-modulated screening boundary; pending dynamical derivation | |r| &lt; 0.3 or wrong phase |
 | Preferred-direction recovery | signed annual phase near aphelion velocity tangent; CMB apex anti-phase | Phenomenological hypothesis: preferred-axis structure along the cosmological drift gradient; pending full inhomogeneous solution | axis > 60° separation |
 
@@ -1613,7 +1614,7 @@ Independent replication remains essential. If replication fails to confirm a rob
 
 | Test | Configuration | GR Prediction | TEP Prediction |
 |---|---|---|---|
-| Triangle Holonomy | One-way closed loop (MEO) | Hresid = 0 | Hresid $\approx 4.33\times10^{-13}$ s ($\sim 4.33\times10^{5}$ as) at $B_0 = +1$ |
+| Triangle Holonomy | Direction-reversed $\mathrm{CW} - \mathrm{CCW}$ one-way closed loop (20,000 km MEO, 1,000–3,000 km arc) | Hresid = 0 | $|H_{\rm resid}| = 1.13\times 10^{-20}\text{--}9.80\times 10^{-20}$ s ($0.011\text{--}0.098$ as) on 20,000 km MEO at $Z$-dressed $B_0 = +1$ ($2.54\times 10^{-20}$ s / $0.025$ as on 2,000 km reference loop; algebraic-depth-proxy diagnostic $7.32\times 10^{-20}$ s; $\le 3.39\text{--}29.9$ as undressed Cassini ceiling) |
 | Interplanetary Closed-Loop | AU-scale direction-reversed loop | Hresid = 0 | HAU,resid ~ 0.1–10 ps |
 | GNSS Replication | Raw data analysis | No correlations (or systematic origin) | Distance-structured correlations (characteristic scale to be established by replication) |
 | Optical Clock Network | Continental one-way | No spatial structure | Screening maps / Correlations |
@@ -1732,7 +1733,7 @@ TEP alternative:
 
 - If φ differs at A and B, clocks tick at different rates
 
-- Light still travels at c in both directions (conformal coupling preserves null cones)
+- Light still travels at invariant local speed $c$ in every freely falling laboratory (universal coupling to $\tilde g_{\mu\nu}$)
 
 A conformal clock-rate difference can alter transported clock histories, but clocks and photons remain governed by the same matter metric $\tilde g_{\mu\nu}$. The independent observable is therefore not a disagreement between a clock metric and a light metric, but the GR-subtracted closed-loop residual $H_{\rm resid}=\oint_C(\tilde\sigma-\sigma_{\rm GR})$, which is nonzero only when the transport contains disformal or otherwise non-exact structure.
 
@@ -1748,7 +1749,7 @@ TEP is not a simple Reichenbach ε ≠ 1/2 anisotropic light-speed theory. This 
 
 - Not a Lorentz violation: Local Lorentz invariance holds exactly in freely falling laboratories. The speed of light is isotropic locally (ε = 1/2 locally).
 
-- Not a preferred-frame theory (in the conventional sense): While the scalar field φ defines a cosmic rest frame, this does not violate local Lorentz symmetry because the conformal coupling preserves null cones.
+- Not a preferred-frame theory (in the local Lorentz-violating sense): While the cosmic synchrony foliation $\theta(x)$ defines a cosmological temporal gradient, every freely falling laboratory experiences exact Special Relativity with invariant local $c$ on tangent spaces of $\tilde g_{\mu\nu}$.
 
 #### What TEP Actually Claims
 
@@ -1881,7 +1882,7 @@ These are genuine constraints on the space of viable theories. Many alternatives
 
 The underdetermination is resolvable. Experiments that could distinguish GR from TEP include:
 
-- *Triangle Holonomy Test:* One-way timing around a large-area closed loop (e.g., ground-satellite-ground), measuring a GR-subtracted residual holonomy $H_{\rm resid}$. GR predicts $H_{\rm resid} = 0$; a nonzero residual indicates non-exact time geometry.
+- *Triangle Holonomy Test:* Direction-reversed $\mathrm{CW} - \mathrm{CCW}$ one-way timing around a large-area closed loop (e.g., ground-satellite-ground), measuring a GR-subtracted residual holonomy $H_{\rm resid}$. GR predicts $H_{\rm resid} = 0$; under Paper 0's kinetically dressed chronometric disformal benchmark ($\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91$ meV, $Z(\xi) = 1 + k\sqrt{\xi} + 2\xi$, canonical $B_0 = +1$ admissible under Cassini and GW170817), the Gauss-flux-gradient benchmark sits at $|H_{\rm resid}| = 2.54\times 10^{-20}$ s on the 2,000 km reference loop (algebraic-depth-proxy diagnostic $7.32\times 10^{-20}$ s) and $|H_{\rm resid}| = 1.13\times 10^{-20}$ to $9.80\times 10^{-20}$ s ($4.13\times 10^{-20}$ to $3.38\times 10^{-19}$ fractional) across the 20,000 km MEO triangles (versus $\le 3.39\times 10^{-18}$ to $2.99\times 10^{-17}$ s under the undressed Cassini ceiling). Paper 16's separate single-sightline phase-closure detection motivates this test but does not replace it: continuous nanosecond delay circulation is not claimed, and transfer calibration plus independent replication remain open.
 
 - *Matter-Wave Interferometry:* Atom interferometers in gradiometric configurations sensitive to gradients of the scalar field $\nabla\nabla \phi$ via the conformal factor, distinguishable from GR gravity by combining with mechanical gravimeters.
 
@@ -1955,9 +1956,9 @@ The pattern is consistent: each test constrains its intended observable with pre
 | Hafele-Keating (1972) | Confirms time dilation | Proper time on closed worldlines | Compatible |
 | Gravity Probe A (1976) | Confirms GR to 7×10⁻⁵ | Two-way clock comparison | Compatible |
 | GPS (1978-present) | Proves GR corrections | Self-consistency of GR model | Compatible |
-| Lunar Laser Ranging (1969-present) | Nordtvedt effect null | Two-way ranging; gravitational sector only | Compatible |
+| Lunar Laser Ranging (1969-present) | Nordtvedt effect null | Two-way ranging; screened g̃μν → gμν sector | Compatible |
 | Cassini (2003) | γ = 1 to 10⁻⁵ | Two-way Shapiro delay | Compatible |
-| Gravity Probe B (2011) | Confirms frame-dragging | Gyroscope precession (gμν only) | Compatible |
+| Gravity Probe B (2011) | Confirms frame-dragging | Gyroscope precession (screened g̃μν → gμν sector) | Compatible |
 | LIGO/Virgo (2015-present) | Detects gravitational waves | GW propagation on gμν | Compatible |
 | GW170817 (2017) | |cg − cγ|/c bounded at few × 10⁻¹⁵ (assumption-dependent) | Disformal coupling only | Compatible |
 | Optical Clocks (2022) | Redshift at 10⁻¹⁸ | Local Lorentz invariance | Compatible |
@@ -2068,69 +2069,69 @@ Zumalacárregui, M., & García-Bellido, J. (2014). Transforming gravity: From de
 
 ### TEP Research Program
 
-Smawfield, M. L. (2025). *Temporal Equivalence Principle: Dynamic Time & Emergent Light Speed*. Preprint v0.16 (Jakarta). Zenodo. DOI: [10.5281/zenodo.16921911](https://doi.org/10.5281/zenodo.16921911) (Paper 0)
+Smawfield, M. L. (2025). *Temporal Equivalence Principle: Dynamic Time & Emergent Light Speed*. Preprint v0.19 (Jakarta). Zenodo. DOI: [10.5281/zenodo.16921911](https://doi.org/10.5281/zenodo.16921911) (Paper 0)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Distance-Structured Correlations in GNSS Clocks*. Preprint v0.28 (Jaipur). Zenodo. DOI: [10.5281/zenodo.17127229](https://doi.org/10.5281/zenodo.17127229) (Paper 1)
+Smawfield, M. L. (2025). *Global Time Echoes: Distance-Structured Correlations in GNSS Clocks*. Preprint v0.29 (Jaipur). Zenodo. DOI: [10.5281/zenodo.17127229](https://doi.org/10.5281/zenodo.17127229) (Paper 1)
 
-Smawfield, M. L. (2025). *Global Time Echoes: 25-Year Analysis of CODE Precise Clock Products*. Preprint v0.21 (Cairo). Zenodo. DOI: [10.5281/zenodo.17517141](https://doi.org/10.5281/zenodo.17517141) (Paper 2)
+Smawfield, M. L. (2025). *Global Time Echoes: 25-Year Analysis of CODE Precise Clock Products*. Preprint v0.23 (Cairo). Zenodo. DOI: [10.5281/zenodo.17517141](https://doi.org/10.5281/zenodo.17517141) (Paper 2)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Raw RINEX Consistency Test*. Preprint v0.9 (Kathmandu). Zenodo. DOI: [10.5281/zenodo.17860166](https://doi.org/10.5281/zenodo.17860166) (Paper 3)
+Smawfield, M. L. (2025). *Global Time Echoes: Raw RINEX Consistency Test*. Preprint v0.10 (Kathmandu). Zenodo. DOI: [10.5281/zenodo.17860166](https://doi.org/10.5281/zenodo.17860166) (Paper 3)
 
-Smawfield, M. L. (2025). *Temporal-Spatial Coupling in Gravitational Lensing: A Reinterpretation of Dark Matter Observations*. Preprint v0.9 (Tortola). Zenodo. DOI: [10.5281/zenodo.17982540](https://doi.org/10.5281/zenodo.17982540) (Paper 4)
+Smawfield, M. L. (2025). *Temporal-Spatial Coupling in Gravitational Lensing: A Reinterpretation of Dark Matter Observations*. Preprint v0.11 (Tortola). Zenodo. DOI: [10.5281/zenodo.17982540](https://doi.org/10.5281/zenodo.17982540) (Paper 4)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Empirical Synthesis*. Preprint v0.8 (Singapore). Zenodo. DOI: [10.5281/zenodo.18004832](https://doi.org/10.5281/zenodo.18004832) (Paper 5)
+Smawfield, M. L. (2025). *Global Time Echoes: Empirical Synthesis*. Preprint v0.9 (Singapore). Zenodo. DOI: [10.5281/zenodo.18004832](https://doi.org/10.5281/zenodo.18004832) (Paper 5)
 
-Smawfield, M. L. (2025). *Temporal Topology Saturation Scale: Cross-Scale Consistency of ρ_T*. Preprint v0.9 (New Delhi). Zenodo. DOI: [10.5281/zenodo.18064365](https://doi.org/10.5281/zenodo.18064365) (Paper 6)
+Smawfield, M. L. (2025). *Temporal Topology Saturation Scale: Cross-Scale Consistency of ρ_T*. Preprint v0.13 (New Delhi). Zenodo. DOI: [10.5281/zenodo.18064365](https://doi.org/10.5281/zenodo.18064365) (Paper 6)
 
-Smawfield, M. L. (2025). *The Soliton Wake: Exploring RBH-1 as a Temporal Topology Candidate*. Preprint v0.5 (Blantyre). Zenodo. DOI: [10.5281/zenodo.18059250](https://doi.org/10.5281/zenodo.18059250) (Paper 7)
+Smawfield, M. L. (2025). *The Soliton Wake: Exploring RBH-1 as a Temporal Topology Candidate*. Preprint v0.6 (Blantyre). Zenodo. DOI: [10.5281/zenodo.18059250](https://doi.org/10.5281/zenodo.18059250) (Paper 7)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Optical-Domain Consistency Test via Satellite Laser Ranging*. Preprint v0.7 (Mombasa). Zenodo. DOI: [10.5281/zenodo.18064581](https://doi.org/10.5281/zenodo.18064581) (Paper 8)
+Smawfield, M. L. (2025). *Global Time Echoes: Optical-Domain Consistency Test via Satellite Laser Ranging*. Preprint v0.8 (Mombasa). Zenodo. DOI: [10.5281/zenodo.18064581](https://doi.org/10.5281/zenodo.18064581) (Paper 8)
 
-Smawfield, M. L. (2025). *What Do Precision Tests of General Relativity Actually Measure?*. Preprint v0.9 (Istanbul). Zenodo. DOI: [10.5281/zenodo.18109760](https://doi.org/10.5281/zenodo.18109760) (Paper 9 — this work)
+Smawfield, M. L. (2025). *What Do Precision Tests of General Relativity Actually Measure?*. Preprint v0.10 (Istanbul). Zenodo. DOI: [10.5281/zenodo.18109760](https://doi.org/10.5281/zenodo.18109760) (Paper 9 — this work)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Suppressed Density Scaling in Globular Cluster Pulsars*. Preprint v0.10 (Caracas). Zenodo. DOI: [10.5281/zenodo.18165798](https://doi.org/10.5281/zenodo.18165798) (Paper 10)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Suppressed Density Scaling in Globular Cluster Pulsars*. Preprint v0.11 (Caracas). Zenodo. DOI: [10.5281/zenodo.18165798](https://doi.org/10.5281/zenodo.18165798) (Paper 10)
 
-Smawfield, M. L. (2026). *The Cepheid Bias: Resolving the Hubble Tension*. Preprint v0.12 (Kingston upon Hull). Zenodo. DOI: [10.5281/zenodo.18209702](https://doi.org/10.5281/zenodo.18209702) (Paper 11)
+Smawfield, M. L. (2026). *The Cepheid Bias: Resolving the Hubble Tension*. Preprint v0.13 (Kingston upon Hull). Zenodo. DOI: [10.5281/zenodo.18209702](https://doi.org/10.5281/zenodo.18209702) (Paper 11)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Unified Resolution to the JWST High-Redshift Anomalies*. Preprint v0.8 (Kos). Zenodo. DOI: [10.5281/zenodo.19000827](https://doi.org/10.5281/zenodo.19000827) (Paper 12)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Unified Resolution to the JWST High-Redshift Anomalies*. Preprint v0.10 (Kos). Zenodo. DOI: [10.5281/zenodo.19000827](https://doi.org/10.5281/zenodo.19000827) (Paper 12)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear Recovery in Gaia DR3 Wide Binaries*. Preprint v0.7 (Kilifi). Zenodo. DOI: [10.5281/zenodo.19102061](https://doi.org/10.5281/zenodo.19102061) (Paper 13)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear Recovery in Gaia DR3 Wide Binaries*. Preprint v0.8 (Kilifi). Zenodo. DOI: [10.5281/zenodo.19102061](https://doi.org/10.5281/zenodo.19102061) (Paper 13)
 
-Smawfield, M. L. (2026). *Global Time Echoes: MGEX Multi-GNSS Clock Replication, 2025–2026*. Preprint v0.4 (Suva). Zenodo. DOI: [10.5281/zenodo.20572726](https://doi.org/10.5281/zenodo.20572726) (Paper 14)
+Smawfield, M. L. (2026). *Global Time Echoes: MGEX Multi-GNSS Clock Replication, 2025–2026*. Preprint v0.6 (Suva). Zenodo. DOI: [10.5281/zenodo.20572726](https://doi.org/10.5281/zenodo.20572726) (Paper 14)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear in the Earth Flyby Anomaly*. Preprint v0.4 (Yogyakarta). Zenodo. DOI: [10.5281/zenodo.19454862](https://doi.org/10.5281/zenodo.19454862) (Paper 15)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear in the Earth Flyby Anomaly*. Preprint v0.5 (Yogyakarta). Zenodo. DOI: [10.5281/zenodo.19454862](https://doi.org/10.5281/zenodo.19454862) (Paper 15)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Synchronization Holonomy in Pulsar Scintillation*. Preprint v0.5 (Sintra). Zenodo. DOI: [10.5281/zenodo.19454619](https://doi.org/10.5281/zenodo.19454619) (Paper 16)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Synchronization Holonomy in Pulsar Scintillation*. Preprint v0.7 (Sintra). Zenodo. DOI: [10.5281/zenodo.19454619](https://doi.org/10.5281/zenodo.19454619) (Paper 16)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Lunar Laser Ranging and the Nordtvedt Effect*. Preprint v0.5 (Lucknow). Zenodo. DOI: [10.5281/zenodo.19446028](https://doi.org/10.5281/zenodo.19446028) (Paper 17)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Lunar Laser Ranging and the Nordtvedt Effect*. Preprint v0.6 (Lucknow). Zenodo. DOI: [10.5281/zenodo.19446028](https://doi.org/10.5281/zenodo.19446028) (Paper 17)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Native hi_class Conformal Implementation, Linear Perturbation Closure, and CMB Acoustic Peak Preservation*. Preprint v0.8 (Cambridge). Zenodo. DOI: [10.5281/zenodo.20572722](https://doi.org/10.5281/zenodo.20572722) (Paper 18)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Native hi_class Conformal Implementation, Linear Perturbation Closure, and CMB Acoustic Peak Preservation*. Preprint v0.9 (Cambridge). Zenodo. DOI: [10.5281/zenodo.20572722](https://doi.org/10.5281/zenodo.20572722) (Paper 18)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Blind-Prediction Residual Test in Multiply-Imaged Supernovae*. Preprint v0.3 (Lisboa). Zenodo. DOI: [10.5281/zenodo.20572719](https://doi.org/10.5281/zenodo.20572719) (Paper 19)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Blind-Prediction Residual Test in Multiply-Imaged Supernovae*. Preprint v0.5 (Lisboa). Zenodo. DOI: [10.5281/zenodo.20572719](https://doi.org/10.5281/zenodo.20572719) (Paper 19)
 
 Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Sidereal Modulation Audit of LHC Luminosity Data*. Preprint v0.2 (Hanoi). In preparation. (Paper 20)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Standard-Siren Test of Bi-Metric Gravitational-Wave Propagation*. Preprint v0.2 (Maputo). Zenodo. DOI: [10.5281/zenodo.20572695](https://doi.org/10.5281/zenodo.20572695) (Paper 22)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Standard-Siren Test of Bi-Metric Gravitational-Wave Propagation*. Preprint v0.7 (Maputo). Zenodo. DOI: [10.5281/zenodo.20572695](https://doi.org/10.5281/zenodo.20572695) (Paper 22)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: The Dirac Limit of Dynamical Proper Time*. Preprint v0.4 (Qatar). Zenodo. DOI: [10.5281/zenodo.20572697](https://doi.org/10.5281/zenodo.20572697) (Paper 23)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: The Dirac Limit of Dynamical Proper Time*. Preprint v0.5 (Qatar). Zenodo. DOI: [10.5281/zenodo.20572697](https://doi.org/10.5281/zenodo.20572697) (Paper 23)
 
 Smawfield, M. L. (2026). *Temporal Equivalence Principle: Fermion Spin as Temporal-Orientation Holonomy*. Preprint v0.1 (Paris). In preparation. (Paper 24)
 
 Smawfield, M. L. (2026). *Temporal Equivalence Principle: Disformal Kinematics and the Measurement Landscape*. Preprint v0.2 (Kuala Lumpur). In preparation. (Paper 25)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Covariant Alternative to Cosmic Expansion*. Preprint v0.4 (Athens). Zenodo. DOI: [10.5281/zenodo.20370143](https://doi.org/10.5281/zenodo.20370143) (Paper 26)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Covariant Alternative to Cosmic Expansion*. Preprint v0.6 (Athens). Zenodo. DOI: [10.5281/zenodo.20370143](https://doi.org/10.5281/zenodo.20370143) (Paper 26)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Horizon Cosmology and the Absence of a Physical Big Bang Singularity*. Preprint v0.5 (Thika). Zenodo. DOI: [10.5281/zenodo.20723059](https://doi.org/10.5281/zenodo.20723059) (Paper 27)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Horizon Cosmology and the Absence of a Physical Big Bang Singularity*. Preprint v0.6 (Thika). Zenodo. DOI: [10.5281/zenodo.20723059](https://doi.org/10.5281/zenodo.20723059) (Paper 27)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Black Holes and the Temporal Horizon*. Preprint v0.4 (Bahrain). Zenodo. DOI: [10.5281/zenodo.21677826](https://doi.org/10.5281/zenodo.21677826) (Paper 28)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Black Holes and the Temporal Horizon*. Preprint v0.5 (Bahrain). Zenodo. DOI: [10.5281/zenodo.21677826](https://doi.org/10.5281/zenodo.21677826) (Paper 28)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Dynamical Proper Time and the Illusion of Primordial Deuterium*. Preprint v0.6 (Dubai). Zenodo. DOI: [10.5281/zenodo.21841147](https://doi.org/10.5281/zenodo.21841147) (Paper 29)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Dynamical Proper Time and the Illusion of Primordial Deuterium*. Preprint v0.7 (Dubai). Zenodo. DOI: [10.5281/zenodo.21841147](https://doi.org/10.5281/zenodo.21841147) (Paper 29)
 
-Smawfield, M. L. (2026). *The Mount Wilson Paradigm: Restoring the Eternal Universe via the Temporal Equivalence Principle*. Preprint v0.3 (Harare). Zenodo. DOI: [10.5281/zenodo.21954257](https://doi.org/10.5281/zenodo.21954257) (Paper 30)
+Smawfield, M. L. (2026). *The Mount Wilson Paradigm: Restoring the Eternal Universe via the Temporal Equivalence Principle*. Preprint v0.5 (Harare). Zenodo. DOI: [10.5281/zenodo.21954257](https://doi.org/10.5281/zenodo.21954257) (Paper 30)
 
-Smawfield, M. L. (2026). *Cosmological Voids vs Temporal Shear: An Empirical Falsification of Kinematic Hubble Tension Solutions*. Preprint v0.4 (Valencia). Zenodo. DOI: [10.5281/zenodo.22150139](https://doi.org/10.5281/zenodo.22150139) (Paper 31)
+Smawfield, M. L. (2026). *Cosmological Voids vs Temporal Shear: An Empirical Falsification of Kinematic Hubble Tension Solutions*. Preprint v0.5 (Valencia). Zenodo. DOI: [10.5281/zenodo.22150139](https://doi.org/10.5281/zenodo.22150139) (Paper 31)
 
-Smawfield, M. L. (2026). *TEP-PPP: Operational Time Echoes — Phase-Resolved Spatial Clock Priors for GNSS Outage Bridging*. Preprint v0.1 (Pune). In preparation. (Paper 33)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Phase-Resolved Spatial Clock Priors for GNSS Outage Bridging*. Preprint v0.7 (Pune). Zenodo. DOI: [10.5281/zenodo.23704945](https://doi.org/10.5281/zenodo.23704945) (Paper 33)
 
 ### Galileo Eccentric Orbit Tests
 
@@ -2166,6 +2167,8 @@ Clivati, C., et al. (2022). Coherent optical-fiber link across Italy and France.
 
 Caldwell, E. D., et al. (2023). Quantum-limited optical time transfer for future geosynchronous links. *Nature*, 618(7966), 721-726. [doi:10.1038/s41586-023-06032-5](https://doi.org/10.1038/s41586-023-06032-5)
 
+Pizzocaro, M., et al. (2026). International optical clock comparison using the European optical fiber network. *Physical Review Research*, 8, 033250. [doi:10.1103/l4bh-ryxs](https://doi.org/10.1103/l4bh-ryxs) (Dataset: [doi:10.5281/zenodo.16539534](https://doi.org/10.5281/zenodo.16539534))
+
 ### Test Theories and Synchronization
 
 Mansouri, R., & Sexl, R. U. (1977). A test theory of special relativity: I. Simultaneity and clock synchronization. *General Relativity and Gravitation*, 8(7), 497-513. [doi:10.1007/BF00762634](https://doi.org/10.1007/BF00762634)
@@ -2200,7 +2203,7 @@ Di Valentino, E., et al. (2021). In the realm of the Hubble tension—a review o
 
 ## Data Availability & Reproducibility
 
-This work follows open-science practices. All results are fully reproducible from the analysis code and documentation provided. As a theoretical/methodological analysis paper, this work synthesizes established experimental results from the published literature rather than generating new primary data.
+This work follows open-science practices. All results are fully reproducible from the analysis code and documentation provided. As a theoretical/methodological analysis paper, this work synthesizes established experimental results from the published literature rather than generating new primary data; the MEO triangle-holonomy sensitivity tables in Section 8.2 are regenerated deterministically by `scripts/compute_meo_holonomy_benchmarks.py` (archived in `results/meo_holonomy_benchmarks.json`) against pinned Paper 0 implementations (`TEP/scripts/steps/step_15_holonomy_amplitude.py` and `TEP/scripts/steps/step_88_microscopic_disformal_eft_closure.py`, DOI: [10.5281/zenodo.16921911](https://doi.org/10.5281/zenodo.16921911)) with SHA-256 provenance hashes recorded in the JSON output.
 
 ### Repository & Code
 
@@ -2213,7 +2216,7 @@ The repository contains the complete manuscript source, methodological framework
 ```
 TEP-EXP/
 ├── manuscripts/               # Markdown manuscript sources
-│   ├── A9-TEP-EXP-v0.9-Istanbul.md  # Primary manuscript
+│   ├── A9-TEP-EXP-v0.10-Istanbul.md  # Primary manuscript
 │   └── [other versions]
 ├── site/
 │   ├── components/            # HTML manuscript sections
@@ -2232,7 +2235,10 @@ TEP-EXP/
 │   │   └── 13_reproducibility.html
 │   ├── public/                # Static assets
 │   └── manifest.json          # Site configuration
+├── results/
+│   └── meo_holonomy_benchmarks.json      # Archived MEO holonomy benchmarks + Paper 0 SHA-256 provenance
 ├── scripts/
+│   ├── compute_meo_holonomy_benchmarks.py # Recomputes R6 and R22 MEO holonomy benchmarks from Paper 0
 │   └── utils/                 # Utility scripts
 │       └── process_pdf.py     # PDF generation helper
 ├── requirements.txt           # Python dependencies

@@ -5,7 +5,7 @@
         <p>
             This work follows open-science practices. All results are fully reproducible from the analysis code 
             and documentation provided. As a theoretical/methodological analysis paper, this work synthesizes 
-            established experimental results from the published literature rather than generating new primary data.
+            established experimental results from the published literature rather than generating new primary data; the MEO triangle-holonomy sensitivity tables in Section 8.2 are regenerated deterministically by <code>scripts/compute_meo_holonomy_benchmarks.py</code> (archived in <code>results/meo_holonomy_benchmarks.json</code>) against pinned Paper 0 implementations (<code>TEP/scripts/steps/step_15_holonomy_amplitude.py</code> and <code>TEP/scripts/steps/step_88_microscopic_disformal_eft_closure.py</code>, DOI: <a href="https://doi.org/10.5281/zenodo.16921911">10.5281/zenodo.16921911</a>) with SHA-256 provenance hashes recorded in the JSON output.
         </p>
     </div>
 
@@ -21,7 +21,7 @@
     <h4>Repository Structure</h4>
     <pre><code>TEP-EXP/
 ├── manuscripts/               # Markdown manuscript sources
-│   ├── A9-TEP-EXP-v0.9-Istanbul.md  # Primary manuscript
+│   ├── A9-TEP-EXP-v0.10-Istanbul.md  # Primary manuscript
 │   └── [other versions]
 ├── site/
 │   ├── components/            # HTML manuscript sections
@@ -40,7 +40,10 @@
 │   │   └── 13_reproducibility.html
 │   ├── public/                # Static assets
 │   └── manifest.json          # Site configuration
+├── results/
+│   └── meo_holonomy_benchmarks.json      # Archived MEO holonomy benchmarks + Paper 0 SHA-256 provenance
 ├── scripts/
+│   ├── compute_meo_holonomy_benchmarks.py # Recomputes R6 and R22 MEO holonomy benchmarks from Paper 0
 │   └── utils/                 # Utility scripts
 │       └── process_pdf.py     # PDF generation helper
 ├── requirements.txt           # Python dependencies
