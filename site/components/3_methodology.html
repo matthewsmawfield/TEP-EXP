@@ -1,10 +1,10 @@
 <h2>2. Methodological Framework</h2>
 
 <p>
-    Before examining individual experiments, it is essential to establish the
-    conceptual tools required to distinguish what precision tests actually
-    measure from what they are commonly claimed to measure. This section
-    develops five key distinctions that structure the subsequent analysis.
+ Before examining individual experiments, it is essential to establish the
+ conceptual tools required to distinguish what precision tests actually
+ measure from what they are commonly claimed to measure. This section
+ develops five key distinctions that structure the subsequent analysis.
 </p>
 
 <!-- include: screening_projection_notice.html -->
@@ -13,359 +13,363 @@
 <h3>2.1 Gauge-Invariant vs. Convention-Dependent Observables</h3>
 
 <p>
-    Not all physical quantities carry the same epistemological weight. A
-    fundamental distinction exists between gauge-invariant
-    observables—quantities that remain unchanged under coordinate
-    transformations—and convention-dependent quantities that depend on arbitrary
-    choices.
+ Not all physical quantities carry the same epistemological weight. A
+ fundamental distinction exists between gauge-invariant
+ observables—quantities that remain unchanged under coordinate
+ transformations—and convention-dependent quantities that depend on arbitrary
+ choices.
 </p>
 
 <div class="key-concept">
-    <h4>Definition 2.1: Gauge-Invariant Observable</h4>
-    <p>
-        An observable O is gauge-invariant if and only if its value is
-        independent of the coordinate system, synchronization convention, or
-        reference frame used to compute it.
-    </p>
+ <h4>Definition 2.1: Gauge-Invariant Observable</h4>
+ <p>
+ An observable O is gauge-invariant if and only if its value is
+ independent of the coordinate system, synchronization convention, or
+ reference frame used to compute it.
+ </p>
 </div>
 
 <p>Examples of gauge-invariant observables include:</p>
 <ul>
-    <li>Proper time elapsed along a worldline: τ = ∫ ds</li>
-    <li>Round-trip light travel time between two events</li>
-    <li>Frequency ratio of co-located clocks</li>
-    <li>Interference fringe count in closed optical paths</li>
+ <li>Proper time elapsed along a worldline: τ = ∫ ds</li>
+ <li>Round-trip light travel time between two events</li>
+ <li>Frequency ratio of co-located clocks</li>
+ <li>Interference fringe count in closed optical paths</li>
 </ul>
 
 <p>Examples of convention-dependent quantities include:</p>
 <ul>
-    <li>One-way speed of light (depends on synchronization)</li>
-    <li>Coordinate time difference between spatially separated events</li>
-    <li>Simultaneity of distant events</li>
+ <li>One-way speed of light (depends on synchronization)</li>
+ <li>Coordinate time difference between spatially separated events</li>
+ <li>Simultaneity of distant events</li>
 </ul>
 
 <p>
-    Most precision tests measure gauge-invariant quantities that are highly sensitive to the conventional gravitational sectors. Gauge invariance itself does not exclude sensitivity to TEP—in particular, the GR-subtracted closed-loop residual holonomy $H_{\rm resid}(C) = \oint_C (\tilde{\sigma} - \sigma_{\rm GR})$ is itself strictly gauge-invariant (Paper 0, Appendix A3).
+ Most precision tests measure gauge-invariant quantities that are highly sensitive to the conventional gravitational sectors. Gauge invariance itself does not exclude sensitivity to TEP—in particular, the GR-subtracted closed-loop residual holonomy $H_{\rm resid}(C) = \oint_C (\tilde{\sigma} - \sigma_{\rm GR})$ is itself strictly gauge-invariant (Paper 0, Appendix A3).
 </p>
 
 <p>
-    The proposed underdetermination arises instead because the existing measurement configurations (predominantly two-way, single-path, or local co-located comparisons) do not generally isolate the particular GR-subtracted, non-exact transport and spatial-correlation observables targeted here, accessing only the subset of gauge-invariant observables on which GR and TEP explicitly agree.
+ The proposed underdetermination arises instead because the existing measurement configurations (predominantly two-way, single-path, or local co-located comparisons) do not generally isolate the particular GR-subtracted, non-exact transport and spatial-correlation observables targeted here, accessing only the subset of gauge-invariant observables on which GR and TEP explicitly agree.
 </p>
 
 <h3>2.2 Two-Way vs. One-Way Measurements</h3>
 
 <p>
-    The distinction between two-way (round-trip) and one-way measurements is not
-    merely technical but fundamental to what can be tested.
+ The distinction between two-way (round-trip) and one-way measurements is not
+ merely technical but fundamental to what can be tested.
 </p>
 
 <div class="key-concept">
-    <h4>The Reichenbach Synchronization Problem</h4>
-    <p>
-        The one-way speed of light cannot be measured without first establishing
-        a synchronization convention between spatially separated clocks. But any
-        synchronization convention presupposes a one-way speed of light. This
-        circularity means the one-way speed is convention-dependent, not
-        empirically determinable.
-    </p>
+ <h4>The Reichenbach Synchronization Problem</h4>
+ <p>
+ The one-way speed of light cannot be measured without first establishing
+ a synchronization convention between spatially separated clocks. But any
+ synchronization convention presupposes a one-way speed of light. This
+ circularity means the one-way speed is convention-dependent, not
+ empirically determinable.
+ </p>
 </div>
 
 <p>Two-way measurements avoid this circularity by using a single clock:</p>
 
 <div class="equation">
-    $$t_{\text{round-trip}} = t_{\text{return}} - t_{\text{emit}} \quad
-    \text{(single clock, gauge-invariant)}$$
+ $$t_{\text{round-trip}} = t_{\text{return}} - t_{\text{emit}} \quad
+ \text{(single clock, gauge-invariant)}$$
 </div>
 
 <p>
-    However, this gauge-invariance comes at a cost: two-way measurements cancel
-    reciprocity-odd (direction-reversing) residuals, though they remain sensitive
-    to reciprocity-even anisotropy of the form $D(\hat n\cdot\nabla\phi)^2$
-    (Appendix B of Paper 0; §7.6 below). If light travels at c
-    + v in one direction and c − v in the return direction, the round-trip time
-    is:
+ However, this gauge-invariance comes at a cost: two-way measurements cancel
+ reciprocity-odd (direction-reversing) residuals, though they remain sensitive
+ to reciprocity-even anisotropy of the form $D(\hat n\cdot\nabla\phi)^2$
+ (Appendix B of Paper 0; §7.6 below). If light travels at c
+ + v in one direction and c − v in the return direction, the round-trip time
+ is:
 </p>
 
 <div class="equation">
-    $$t_{RT} = \frac{L}{c+v} + \frac{L}{c-v} = \frac{2Lc}{c^2 - v^2} \approx
-    \frac{2L}{c} + O\left(\frac{v^2}{c^2}\right)$$
+ $$t_{RT} = \frac{L}{c+v} + \frac{L}{c-v} = \frac{2Lc}{c^2 - v^2} \approx
+ \frac{2L}{c} + O\left(\frac{v^2}{c^2}\right)$$
 </div>
 
 <p>
-    The first-order direction-dependent term cancels exactly. This is not a
-    limitation of experimental precision but a mathematical necessity:
-    round-trip measurements are reciprocity-even and cannot probe
-    reciprocity-odd effects.
+ The first-order direction-dependent term cancels exactly. This is not a
+ limitation of experimental precision but a mathematical necessity:
+ round-trip measurements are reciprocity-even and cannot probe
+ reciprocity-odd effects.
 </p>
 
 <h3>2.3 Local vs. Global Tests</h3>
 
 <p>
-    A third crucial distinction separates local tests—performed within a single
-    freely falling frame—from global tests that probe the structure of spacetime
-    across extended regions.
+ A third crucial distinction separates local tests—performed within a single
+ freely falling frame—from global tests that probe the structure of spacetime
+ across extended regions.
 </p>
 
 <div class="key-concept">
-    <h4>The Equivalence Principle Hierarchy</h4>
-    <ul>
-        <li>
-            <em>Weak Equivalence Principle (WEP):</em> All bodies fall with the
-            same acceleration in a gravitational field.
-        </li>
-        <li>
-            <em>Einstein Equivalence Principle (EEP):</em> In local freely
-            falling frames, non-gravitational physics is Lorentz-invariant.
-        </li>
-        <li>
-            <em>Strong Equivalence Principle (SEP):</em> EEP extends to
-            gravitational physics; local gravitational experiments are
-            position-independent.
-        </li>
-    </ul>
+ <h4>The Equivalence Principle Hierarchy</h4>
+ <ul>
+ <li>
+ <em>Weak Equivalence Principle (WEP):</em> All bodies fall with the
+ same acceleration in a gravitational field.
+ </li>
+ <li>
+ <em>Einstein Equivalence Principle (EEP):</em> In local freely
+ falling frames, non-gravitational physics is Lorentz-invariant.
+ </li>
+ <li>
+ <em>Strong Equivalence Principle (SEP):</em> EEP extends to
+ gravitational physics; local gravitational experiments are
+ position-independent.
+ </li>
+ </ul>
 </div>
 
 <p>
-    The TEP framework satisfies EEP in the screened tangent-space limit: in
-    local freely falling frames where the observable shear sector and disformal
-    response are suppressed ($S_\Sigma(\mathcal{E}) \to 0$,
-    $B(\phi)(\nabla\phi)^2 \to 0$) and the measurement region is small compared
-    to the scalar field's correlation scale, non-gravitational physics reduces
-    to special relativity with invariant $c$. Within that fully screened,
-    sufficiently local regime and for single-metric-reducible observable
-    classes, point-like local tests—however precise—reduce to the same
-    tangent-space limit as GR. Distinguishing the two frameworks requires either
-    unscreened gradient/boundary observables or non-local and statistical
-    observables: spatial covariance in clock residuals across extended baselines
-    and a GR-subtracted residual holonomy H<sub>resid</sub> defined by genuinely
-    one-way, direction-reversing closed loops.
+ In TEP, local matter-frame Lorentz invariance and universality of free fall
+ follow directly from universal coupling to the single causal metric
+ $\tilde{g}_{\mu\nu}$ in every freely falling frame, while environmental
+ screening ($S_\Sigma(\mathcal{E}) \to 0$, $B(\phi)(\nabla\phi)^2 \to 0$)
+ governs whether finite-baseline gradients or disformal responses are
+ observable across a given experimental region. When the measurement region
+ is small compared to the scalar field's correlation scale and the observable
+ shear and disformal sectors are suppressed, non-gravitational physics reduces
+ to special relativity with invariant $c$. Within that fully screened,
+ sufficiently local regime and for single-metric-reducible observable
+ classes, point-like local tests—however precise—reduce to the same
+ tangent-space limit as GR. Distinguishing the two frameworks requires either
+ unscreened gradient/boundary observables or non-local and statistical
+ observables: spatial covariance in clock residuals across extended baselines
+ and a GR-subtracted residual holonomy H<sub>resid</sub> defined by genuinely
+ one-way, direction-reversing closed loops.
 </p>
 
 <p>
-    The operational criterion for "local" is whether the measurement region is
-    small compared to the curvature scale. Modern optical clock experiments
-    operate at millimeter scales where spacetime curvature is negligible—they
-    are quintessentially local tests.
+ The operational criterion for "local" is whether the measurement region is
+ small compared to the curvature scale. Modern optical clock experiments
+ operate at millimeter scales where spacetime curvature is negligible—they
+ are quintessentially local tests.
 </p>
 
 <h3>2.4 The Screening Blind Spot: Temporal Topology and Proximity Regimes</h3>
 
 <p>
-    A fourth distinction concerns the density environment in which experiments
-    are performed. The canonical precision tests are overwhelmingly conducted in
-    dense gravitational environments: Earth's surface, the solar system, or
-    laboratory frames embedded in screened-source or locally constrained regimes. In scalar-tensor
-    frameworks with environment-dependent screening, these locations correspond to
-    regimes where the scalar field gradient is strongly suppressed.
+ A fourth distinction concerns the density environment in which experiments
+ are performed. The canonical precision tests are overwhelmingly conducted in
+ dense gravitational environments: Earth's surface, the solar system, or
+ laboratory frames embedded in screened-source or locally constrained regimes. In scalar-tensor
+ frameworks with environment-dependent screening, these locations correspond to
+ regimes where the scalar field gradient is strongly suppressed.
 </p>
 
 <div class="key-concept">
-    <h4>Temporal Topology and Temporal Shear</h4>
-    <p>
-        In TEP, screening is formulated as a continuous geometric effect rather
-        than a discrete thin-shell boundary. Temporal Topology is the continuous spatial profile of $\ln A(\phi)$. A density-dependent $V_{\rm eff}(\phi;\rho)$ is one optional local realization, not the defining screening law (Paper 0, Axiom A4). In high-acceleration
-        environments (enclosed $M/r^2 \gtrsim g_t/G$), the ambient field's kinetic stiffness
-        suppresses the incremental field gradient (Temporal
-        Shear, ∇φ), driving the shear response toward zero while the Temporal Topology persists.
-        This continuous suppression reconciles local null tests with cosmological dynamics
-        without invoking step-function boundary conditions.
-    </p>
-    <p>
-        The operative quantity for Temporal Shear coupling and clock-sector effects
-        is the local field gradient (Temporal Shear). In high-acceleration environments
-        (enclosed $M/r^2 \gtrsim g_t/G$),
-        suppression of Temporal Shear by environmental state and boundary conditions
-        suppresses the active-gradient/source-charge response $S_\Sigma$; the conformal
-        amplitude/clock response $S_A$ is a distinct projection of the same environmental
-        state, cleanly preserving PPN bounds. In dilute regions, the gradient recovers and the field becomes
-        cosmologically active.
-    </p>
+ <h4>Temporal Topology and Temporal Shear</h4>
+ <p>
+ In TEP, screening is formulated as a continuous geometric effect rather
+ than a discrete thin-shell boundary. Temporal Topology is the continuous spatial profile of $\ln A(\phi)$. A density-dependent $V_{\rm eff}(\phi;\rho)$ is one optional local realization, not the defining screening law (Paper 0, Axiom A4). In high-acceleration
+ environments (enclosed $M/r^2 \gtrsim g_t/G$), the ambient field's kinetic stiffness
+ suppresses the incremental field gradient (Temporal
+ Shear, ∇φ), driving the shear response toward zero while the Temporal Topology persists.
+ This continuous suppression reconciles local null tests with cosmological dynamics
+ without invoking step-function boundary conditions.
+ </p>
+ <p>
+ The operative quantity for Temporal Shear coupling and clock-sector effects
+ is the local field gradient (Temporal Shear). In high-acceleration environments
+ (enclosed $M/r^2 \gtrsim g_t/G$),
+ suppression of Temporal Shear by environmental state and boundary conditions
+ suppresses the active-gradient/source-charge response $S_\Sigma$; the conformal
+ amplitude/clock response $S_A$ is a distinct projection of the same environmental
+ state, cleanly preserving PPN bounds. In dilute regions, the gradient recovers and the field becomes
+ cosmologically active.
+ </p>
 </div>
 
 <div class="equation">
-    $$\Sigma_\mu^{\text{obs}} = \mathcal{S}_\Sigma(\mathcal{E}) \, \nabla_\mu \ln A(\phi),$$
+ $$\Sigma_\mu^{\text{obs}} = \mathcal{S}_\Sigma(\mathcal{E}) \, \nabla_\mu \ln A(\phi),$$
 </div>
 
-<p>where the environmental state is
-$$\mathcal{E} = \{\rho, \Phi/c^2, \nabla\rho, \nabla\Phi, \text{compactness}, R_T(M), \text{proximity}, T, z, \text{boundary geometry}, \text{coherence volume}\}.$$
-This single operator unifies density-saturation, compactness, proximity, thermodynamic/environmental-state response, lensing/cosmological covariance screening, and wide-binary environmental screening across the entire TEP corpus.</p>
+<p>where the environmental state is</p>
+<div class="equation">
+$$\begin{aligned}
+\mathcal{E} = \{&\rho, \Phi/c^2, \nabla\rho, \nabla\Phi, \text{compactness}, R_T(M), \\
+&\text{proximity}, T, z, \text{boundary geometry}, \text{coherence volume}\}.
+\end{aligned}$$
+</div>
+<p>This single operator unifies density-saturation, compactness, proximity, thermodynamic/environmental-state response, lensing/cosmological covariance screening, and wide-binary environmental screening across the entire TEP corpus.</p>
 
 <p>
-    The experimental consequence is that existing precision tests probe the
-    deeply screened regime, where Temporal Shear vanishes continuously. They are
-    insensitive to the field's behavior in the active-shear dilute regime
-    where large-scale structural effects originate. This creates an
-    observable underdetermination in the tested proximity-regime configuration: experiments constrain the screened limit while
-    leaving the active-shear limit largely unexplored.
+ The experimental consequence is that existing precision tests probe the
+ deeply screened regime, where Temporal Shear vanishes continuously. They are
+ insensitive to the field's behavior in the active-shear dilute regime
+ where large-scale structural effects originate. This creates an
+ observable underdetermination in the tested proximity-regime configuration: experiments constrain the screened limit while
+ leaving the active-shear limit largely unexplored.
 </p>
 
 <p>
-    Discriminating tests must therefore either probe dilute environments
-    where Temporal Shear recovers (wide binary systems, galactic halos), map the
-    continuous transition using altitude-varying clock networks, or detect
-    spatial correlations on scales where the field gradient remains active.
+ Discriminating tests must therefore either probe dilute environments
+ where Temporal Shear recovers (wide binary systems, galactic halos), map the
+ continuous transition using altitude-varying clock networks, or detect
+ spatial correlations on scales where the field gradient remains active.
 </p>
 
 <h3>2.5 Single-Path vs. Multipath Configurations</h3>
 
 <p>
-    The final distinction concerns whether signals traverse a single path or
-    multiple paths through spacetime.
+ The final distinction concerns whether signals traverse a single path or
+ multiple paths through spacetime.
 </p>
 
 <div class="key-concept">
-    <h4>Common-Mode Cancellation</h4>
-    <p>
-        When two signals traverse the same path, any path-dependent effects
-        cancel in their comparison. This is why GW170817—where photons and
-        gravitons traveled the same ~130 million light-year path—constrains only
-        their differential propagation speed, not their common-mode time
-        dilation.
-    </p>
+ <h4>Common-Mode Cancellation</h4>
+ <p>
+ When two signals traverse the same path, any path-dependent effects
+ cancel in their comparison. This is why GW170817—where photons and
+ gravitons traveled the same ~130 million light-year path—constrains only
+ their differential propagation speed, not their common-mode time
+ dilation.
+ </p>
 </div>
 
 <p>TEP phenomenology arises from:</p>
 <ul>
-    <li>
-        Multipath configurations (gravitational lensing, where rays sample
-        different field values)
-    </li>
-    <li>
-        Statistical correlations (GNSS, where spatial structure ⟨φ(x)φ(x')⟩ is
-        probed)
-    </li>
-    <li>
-        Closed loops with direction reversal (residual holonomy H<sub
-            >resid</sub
-        >
-        after subtracting modeled GR loop effects)
-    </li>
+ <li>
+ Multipath configurations (gravitational lensing, where rays sample
+ different field values)
+ </li>
+ <li>
+ Statistical correlations (GNSS, where spatial structure ⟨φ(x)φ(x')⟩ is
+ probed)
+ </li>
+ <li>
+ Closed loops with direction reversal (residual holonomy H<sub>resid</sub>
+ after subtracting modeled GR loop effects)
+ </li>
 </ul>
 
 <p>
-    Single-path, single-direction measurements—the dominant mode of precision
-    tests—are structurally incapable of detecting these signatures.
+ Single-path, single-direction measurements—the dominant mode of precision
+ tests—are structurally incapable of detecting these signatures.
 </p>
 
 <h3>2.6 Summary: The Measurement Taxonomy</h3>
 
 <table class="data-table">
-    <thead>
-        <tr>
-            <th>Measurement Type</th>
-            <th>Gauge Status</th>
-            <th>Sensitive To</th>
-            <th>Blind To</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Two-way, local</td>
-            <td>Invariant</td>
-            <td>Local Lorentz violation</td>
-            <td>Direction-dependence, global structure</td>
-        </tr>
-        <tr>
-            <td>Two-way, global</td>
-            <td>Invariant</td>
-            <td>PPN parameters (γ, β)</td>
-            <td>Odd-parity effects, synchronization</td>
-        </tr>
-        <tr>
-            <td>One-way, single-path</td>
-            <td>Convention-dependent</td>
-            <td>Relative clock rates</td>
-            <td>Absolute synchronization</td>
-        </tr>
-        <tr>
-            <td>One-way, closed-loop</td>
-            <td>Invariant</td>
-            <td>Residual holonomy H<sub>resid</sub>, path-dependence</td>
-            <td>—</td>
-        </tr>
-        <tr>
-            <td>Screened (high-acceleration environment)</td>
-            <td>Invariant</td>
-            <td>Screened PPN limits</td>
-            <td>Unscreened dilute behavior</td>
-        </tr>
-    </tbody>
+ <thead>
+ <tr>
+ <th>Measurement Type</th>
+ <th>Gauge Status</th>
+ <th>Sensitive To</th>
+ <th>Blind To</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>Two-way, local</td>
+ <td>Invariant</td>
+ <td>Local Lorentz violation</td>
+ <td>Direction-dependence, global structure</td>
+ </tr>
+ <tr>
+ <td>Two-way, global</td>
+ <td>Invariant</td>
+ <td>PPN parameters (γ, β)</td>
+ <td>Odd-parity effects, synchronization</td>
+ </tr>
+ <tr>
+ <td>One-way, single-path</td>
+ <td>Convention-dependent</td>
+ <td>Relative clock rates</td>
+ <td>Absolute synchronization</td>
+ </tr>
+ <tr>
+ <td>One-way, closed-loop</td>
+ <td>Invariant</td>
+ <td>Residual holonomy H<sub>resid</sub>, path-dependence</td>
+ <td>—</td>
+ </tr>
+ <tr>
+ <td>Screened (high-acceleration environment)</td>
+ <td>Invariant</td>
+ <td>Screened PPN limits</td>
+ <td>Unscreened dilute behavior</td>
+ </tr>
+ </tbody>
 </table>
 
 <p>The 'proximity-regime' boundaries defined by deep local potential wells are physical manifestations of the abstract environmental operator $\mathcal{S}_\Sigma(\mathcal{E})$. Because standard precision tests overwhelmingly operate within deeply saturated macro-environments, they effectively probe only the screened limit of the continuous screening curve, fundamentally blinding these experimental protocols to the active temporal shear. Following Paper 0, $S_A$ is the amplitude/clock projection and $S_\Sigma$ is the active-gradient/source-charge projection. They are distinct responses of the same environmental state $\mathcal{E}$.</p>
 
 <p>
-    The final row—one-way closed-loop measurements—represents the only
-    configuration capable of testing synchronization integrability. No
-    high-precision relativistic-gravity test has directly targeted a
-    convention-independent, direction-reversing, one-way loop observable
-    designed to detect non-integrable synchronization beyond modeled GR terms.
-    Nor has any precision test directly probed the active-shear dilute regime
-    where Temporal Shear recovers and scalar-field spatial structure becomes
-    detectable.
+ The final row—one-way closed-loop measurements—represents the only
+ configuration capable of testing synchronization integrability. No
+ high-precision relativistic-gravity test has directly targeted a
+ convention-independent, direction-reversing, one-way loop observable
+ designed to detect non-integrable synchronization beyond modeled GR terms.
+ Nor has any precision test directly probed the active-shear dilute regime
+ where Temporal Shear recovers and scalar-field spatial structure becomes
+ detectable.
 </p>
 
 <h3>2.7 Canonical Tests and Their Constrained Sectors</h3>
 
 <p>
-    The following table summarizes which theoretical sectors the canonical
-    precision tests actually constrain. Understanding these mappings clarifies
-    why TEP's clock-response sector (κ<sub>X</sub>) and residual holonomy
-    (H<sub>resid</sub>) remain largely untested.
+ The following table summarizes which theoretical sectors the canonical
+ precision tests actually constrain. Understanding these mappings clarifies
+ why TEP's clock-response sector (κ<sub>X</sub>) and residual holonomy
+ (H<sub>resid</sub>) remain largely untested.
 </p>
 
 <table class="data-table">
-    <thead>
-        <tr>
-            <th>Test</th>
-            <th>Sector Constrained</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Cassini (Shapiro delay)</td>
-            <td>Σ<sub>μ</sub><sup>obs</sup>, source charge, Shapiro sector</td>
-        </tr>
-        <tr>
-            <td>MICROSCOPE (Eötvös)</td>
-            <td>Composition-dependent scalar charge</td>
-        </tr>
-        <tr>
-            <td>GW170817/GRB170817A</td>
-            <td>Disformal cone tilt (differential photon-graviton speed)</td>
-        </tr>
-        <tr>
-            <td>GNSS/RINEX/SLR</td>
-            <td>Covariance sector (two-way clock comparisons)</td>
-        </tr>
-        <tr>
-            <td>Cepheids/pulsars/JWST</td>
-            <td>κ<sub>X</sub> clock-response sector (astronomical distance-ladder)</td>
-        </tr>
-        <tr>
-            <td>Triangle holonomy</td>
-            <td>H<sub>resid</sub> (residual synchronization holonomy)</td>
-        </tr>
-    </tbody>
+ <thead>
+ <tr>
+ <th>Test</th>
+ <th>Sector Constrained</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>Cassini (Shapiro delay)</td>
+ <td>Σ<sub>μ</sub><sup>obs</sup>, source charge, Shapiro sector</td>
+ </tr>
+ <tr>
+ <td>MICROSCOPE (Eötvös)</td>
+ <td>Composition-dependent scalar charge</td>
+ </tr>
+ <tr>
+ <td>GW170817/GRB170817A</td>
+ <td>Disformal cone tilt (differential photon-graviton speed)</td>
+ </tr>
+ <tr>
+ <td>GNSS/RINEX/SLR</td>
+ <td>Covariance sector (two-way clock comparisons)</td>
+ </tr>
+ <tr>
+ <td>Cepheids/pulsars/JWST</td>
+ <td>κ<sub>X</sub> clock-response sector (astronomical distance-ladder)</td>
+ </tr>
+ <tr>
+ <td>Triangle holonomy</td>
+ <td>H<sub>resid</sub> (residual synchronization holonomy)</td>
+ </tr>
+ </tbody>
 </table>
 
 <p>
-    The pattern is clear: existing tests constrain source-coupling, composition,
-    and light-propagation sectors, but do not directly probe the clock-response
-    coefficients κ<sub>X</sub> or the residual holonomy H<sub>resid</sub> that
-    discriminate TEP from GR. These coefficients nonetheless occupy a shared
-    phenomenological regime across independent channels: the Cepheid
-    ladder-level response is measured at κ<sub>Cep</sub> = (0.665–1.275) ×
-    10<sup>6</sup> mag in Paper 11 (multi-block joint to redshift-only estimators),
-    bracketing the prespecified channel benchmark
-    κ<sub>gal</sub> = (9.6 ± 4.0) × 10<sup>5</sup> mag — grounded in the
-    Cepheid envelope density ratio ρ<sub>T</sub>/⟨ρ⟩(10 d) = 8.45 × 10<sup>5</sup>,
-    where the SH0ES period-quadratic carrier fit (1.191 ± 0.480) × 10<sup>4</sup> mag
-    constrains the amplitude-sector product λ₀ ρ<sub>T</sub> = 0.199 ± 0.080 g cm⁻³
-    (Paper 11, Steps 62 and 67; λ₀ = 0.010 ± 0.004 at ρ<sub>T</sub> = 20 g cm⁻³) — while the
-    millisecond-pulsar channel's analogous
-    full response coefficient is κ̃<sub>MSP</sub> ~ 2.9 × 10<sup>4</sup>, drawn
-    from an unsuppressed geometric scale of ~10<sup>6</sup> (Paper 10). None of
-    these figures is directly comparable to Cassini's γ constraint or
-    MICROSCOPE's composition bounds.
+ The pattern is clear: existing tests constrain source-coupling, composition,
+ and light-propagation sectors, but do not directly probe the clock-response
+ coefficients κ<sub>X</sub> or the residual holonomy H<sub>resid</sub> that
+ discriminate TEP from GR. These coefficients nonetheless occupy a shared
+ phenomenological regime across independent channels: the Cepheid
+ ladder-level response is measured at κ<sub>Cep</sub> = (0.665–1.275) ×
+ 10<sup>6</sup> mag in Paper 11 (multi-block joint to redshift-only estimators),
+ bracketing the prespecified channel benchmark
+ κ<sub>gal</sub> = (9.6 ± 4.0) × 10<sup>5</sup> mag — grounded in the
+ Cepheid envelope density ratio ρ<sub>T</sub>/⟨ρ⟩(10 d) = 8.45 × 10<sup>5</sup>,
+ where the SH0ES period-quadratic carrier fit constrains the amplitude-sector product λ₀ ρ<sub>T</sub> = 0.233 ± 0.086 g cm⁻³ (six-model median; 0.226 ± 0.084 g cm⁻³ standalone screened, λ₀ = 0.0113 ± 0.0042 at ρ<sub>T</sub> = 20 g cm⁻³; baseline unscreened fit 0.199 ± 0.080 g cm⁻³; Paper 11, Steps 62, 63, and 67) — while the
+ millisecond-pulsar channel's analogous
+ full response coefficient is κ̃<sub>MSP</sub> = (3.9 ± 2.2) × 10<sup>4</sup>, drawn
+ from an unsuppressed geometric scale of ~10<sup>6</sup> (Paper 10). None of
+ these figures is directly comparable to Cassini's γ constraint or
+ MICROSCOPE's composition bounds.
 </p>

@@ -1,5 +1,5 @@
-v0.10 (Istanbul) — 15 December 2026 — Relativistic binary-pulsar dipole closure, MEO triangle holonomy benchmarks, and multimessenger taxonomy
+v0.11 (Istanbul) — 27 December 2026 — Resonator universal-coupling clarification and cross-corpus synthesis alignment
 
-- Added relativistic compact-body Tolman-Oppenheimer-Volkoff scalar-charge suppression benchmarks demonstrating compliance with asymmetric pulsar-white-dwarf dipole radiation and triple-system Strong Equivalence Principle bounds under the unified screening operator
-- Computed quantitative Medium Earth Orbit and continental optical-fibre closed-loop synchronization holonomy benchmarks separating reciprocity-even two-way cancellation from non-exact loop circulation
-- Refined the gravitational-redshift and GW170817 shared-cone audit under the standalone chronometric formulation and synchronized companion citations
+- Clarified that optical-resonator constraints bound surviving differential responses after accounting for universal matter coupling of cavity spacers, reference oscillators, and optical paths, and refined the distinction between universal coupling and environmental screening.
+- Updated cross-paper experimental syntheses for strong lensing (GLAFIC v3 SN Refsdal and SN 2025wny), 3D nonlinear AQUAL Bullet Cluster lensing, and artifact-separated pulsar timing, and refreshed holonomy provenance hashes.
+- Standardized companion citations, acronyms, equation boxing, and print formatting across the manuscript.
