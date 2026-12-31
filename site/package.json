@@ -1,8 +1,8 @@
 {
   "name": "tep-exp-site",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "description": "What Do Precision Tests of General Relativity Actually Measure?",
-  "comment": "Package version matches manuscript version v0.11 (Istanbul)",
+  "comment": "Package version matches manuscript version v0.12 (Istanbul)",
   "main": "index.html",
   "scripts": {
     "dev": "node dev-server.js",

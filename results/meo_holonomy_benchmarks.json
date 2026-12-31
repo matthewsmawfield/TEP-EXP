@@ -6,13 +6,83 @@
   "u_thresh": 5.284469530467727e-09,
   "paper0_provenance": {
     "paper0_doi": "10.5281/zenodo.16921911",
-    "paper0_git_head": "c458acc3575461745372f168805d065ca4856f79",
+    "paper0_git_head": "7482a163f8971c9b3f59d2dab6510119a372f35d",
     "step_15_script_sha256": "903a7a88778b580c5d7fac800825b8f3a132df15b4c6e877799b0b2694a63865",
     "step_15_results_sha256": "48eee9d073b58b382d00c44f6ed1774fcb6695536fb53875ca589a541225dc64",
-    "step_88_script_sha256": "094b527b4082280cc2d7a6dcc590e8d7568a4545fe6351abe2a8ee0926fd557f",
-    "step_88_results_sha256": "dd45e7a7c00903e7bee27b794ab3370051fe49824067db8a762375b5dfc7313c",
-    "this_script_sha256": "23ca8a611238d177063d4d836c57286ee43a72623dd7c7e368b5e8c4b6d89fdc",
+    "step_88_script_sha256": "fe0a673ecb617375fddaac5827816a258b68ec20f15839fe40900e8b6402c92a",
+    "step_88_results_sha256": "671a7cc12d0783c02d0d878f0ff29e32e1c61df797e614c576962689161a0a1a",
+    "this_script_sha256": "a533e5b0229dc0a10a29b3b0015dda71a81cdb120039a0f0cfb92e47d13b4e75",
     "undressed_cassini_doppler_max_B0": 1.848877783466326e-05
+  },
+  "zero_parameter_B0_eq_0_reciprocal_cmb_floor": {
+    "w_CMB_km_s": 369.82,
+    "cmb_dipole_galactic_l_b_deg": [
+      264.02,
+      48.25
+    ],
+    "formula": "H_resid^(B=0)(C) = -(4 gamma_w^2 / c^2) oint_C u_grav(x) (w(t) . dx)",
+    "sidereal_harmonic_lock": "23h 56m 04.09s sidereal phase locked to CMB dipole + ~8% annual v_Earth modulation",
+    "reference_2000km_60deg": {
+      "ground_separation_deg": 60.0,
+      "ground_surface_arc_km": 6671.695598673524,
+      "slant_leg_AS_km": 4276.700847262589,
+      "slant_leg_SB_km": 4276.700847262589,
+      "one_loop_light_time_s": 0.050785458029096585,
+      "six_link_light_time_s": 0.10157091605819317,
+      "single_orientation_abs_H_s": 1.913084481667582e-21,
+      "direction_reversed_CW_minus_CCW_s": 3.826168963335164e-21,
+      "direction_reversed_fraction": 3.76699267056234e-20
+    },
+    "meo_20000km_1000km_arc": {
+      "ground_separation_deg": 8.993216059187306,
+      "ground_surface_arc_km": 1000.0,
+      "slant_leg_AS_km": 20025.840185365683,
+      "slant_leg_SB_km": 20025.840185365683,
+      "one_loop_light_time_s": 0.1369336661922675,
+      "six_link_light_time_s": 0.273867332384535,
+      "single_orientation_abs_H_s": 2.53948823678061e-21,
+      "direction_reversed_CW_minus_CCW_s": 5.07897647356122e-21,
+      "direction_reversed_fraction": 1.85453899497216e-20
+    },
+    "meo_20000km_2000km_arc": {
+      "ground_separation_deg": 17.986432118374612,
+      "ground_surface_arc_km": 2000.0,
+      "slant_leg_AS_km": 20103.003095896795,
+      "slant_leg_SB_km": 20103.003095896795,
+      "one_loop_light_time_s": 0.14078408267293233,
+      "six_link_light_time_s": 0.28156816534586465,
+      "single_orientation_abs_H_s": 5.055556265507285e-21,
+      "direction_reversed_CW_minus_CCW_s": 1.011111253101457e-20,
+      "direction_reversed_fraction": 3.590999898228754e-20
+    },
+    "meo_20000km_3000km_arc": {
+      "ground_separation_deg": 26.979648177561916,
+      "ground_surface_arc_km": 3000.0,
+      "slant_leg_AS_km": 20230.430373339543,
+      "slant_leg_SB_km": 20230.430373339543,
+      "one_loop_light_time_s": 0.14496982691498891,
+      "six_link_light_time_s": 0.28993965382997783,
+      "single_orientation_abs_H_s": 7.525048222441793e-21,
+      "direction_reversed_CW_minus_CCW_s": 1.5050096444883586e-20,
+      "direction_reversed_fraction": 5.190768577556847e-20
+    },
+    "meo_20000km_60deg_continental": {
+      "ground_separation_deg": 60.0,
+      "ground_surface_arc_km": 6671.695598673524,
+      "slant_leg_AS_km": 21095.450875167207,
+      "slant_leg_SB_km": 21095.450875167207,
+      "one_loop_light_time_s": 0.16298808073753454,
+      "six_link_light_time_s": 0.3259761614750691,
+      "single_orientation_abs_H_s": 1.5835228578661133e-20,
+      "direction_reversed_CW_minus_CCW_s": 3.1670457157322266e-20,
+      "direction_reversed_fraction": 9.71557460337309e-20
+    },
+    "wettzell_gring_4mx4m_control": {
+      "area_m2": 16.0,
+      "CW_minus_CCW_s": 1.2212632031951321e-32,
+      "earth_sagnac_s": 5.1926861846396365e-20,
+      "ratio_to_earth_sagnac": 2.351891024741149e-13
+    }
   },
   "benchmarks": {
     "paper0_R6_reference_2000km_60deg": {

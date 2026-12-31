@@ -1,5 +1,4 @@
-v0.11 (Istanbul) — 27 December 2026 — Resonator universal-coupling clarification and cross-corpus synthesis alignment
+v0.12 (Istanbul) — 31 December 2026 — MEO optical-triangle holonomy floor and disformal benchmarks
 
-- Clarified that optical-resonator constraints bound surviving differential responses after accounting for universal matter coupling of cavity spacers, reference oscillators, and optical paths, and refined the distinction between universal coupling and environmental screening.
-- Updated cross-paper experimental syntheses for strong lensing (GLAFIC v3 SN Refsdal and SN 2025wny), 3D nonlinear AQUAL Bullet Cluster lensing, and artifact-separated pulsar timing, and refreshed holonomy provenance hashes.
-- Standardized companion citations, acronyms, equation boxing, and print formatting across the manuscript.
+- Added the parameter-free CMB-dipole-locked reciprocal synchronization holonomy floor alongside the solar-gradient-locked disformal signal for 2,000 km and 20,000 km optical triangles.
+- Harmonized binary-pulsar equivalence margins and multi-messenger disformal bounds with Paper 0 (v0.21).

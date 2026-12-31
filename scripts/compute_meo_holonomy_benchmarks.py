@@ -192,6 +192,7 @@ def main() -> None:
                 s88_json["single_scale_eft_identification"]["undressed_Z_eq_1_control_cassini_doppler_max_B0"]
             ),
         },
+        "zero_parameter_B0_eq_0_reciprocal_cmb_floor": s88_json["zero_parameter_B0_eq_0_reciprocal_cmb_holonomy_floor"],
         "benchmarks": benchmarks,
     }
     out_dir = ROOT / "results"

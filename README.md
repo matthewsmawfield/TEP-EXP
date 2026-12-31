@@ -6,8 +6,8 @@
 ![TEP-EXP: Precision Tests of General Relativity](site/public/image.webp)
 
 **Author:** Matthew Lukin Smawfield  
-**Version:** v0.11 (Istanbul)  
-**First published:** 31 December 2025 · **Last updated:** 27 December 2026
+**Version:** v0.12 (Istanbul)  
+**First published:** 31 December 2025 · **Last updated:** 31 December 2026
 **Status:** Preprint  
 **DOI:** [10.5281/zenodo.18109760](https://doi.org/10.5281/zenodo.18109760)
 **Website:** [https://mlsmawfield.com/tep/exp/](https://mlsmawfield.com/tep/exp/)
@@ -23,7 +23,7 @@ This paper formalizes a measurement taxonomy distinguishing gauge-invariant from
 
 These characteristics do not diminish the experimental achievements but indicate that, in many cases, the tests primarily constrain parameter space within assumed frameworks rather than systematically discriminating between alternatives.
 
-Discriminating observables—specifically loop asymmetries, spatial correlations, and proximity-regime screening transitions—are proposed, together with experimental configurations capable of resolving the underdetermination. Under Paper 0's unified local covariant $\sigma = 1$ Causal Area Reciprocity closure (which enforces exact Tolman-charge equality for compact stars so binary-pulsar dipole and triple-system Strong Equivalence Principle bounds pass by $54.7\times$ to $9.15\times 10⁹\times$) and kinetically dressed chronometric disformal normalization anchored to the derived cosmic-drift scale $\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91\ \mathrm{meV}$ ($Z(\xi) = 1 + k\sqrt{\xi} + 2\xi$), the canonical unit coefficient $B_0 = +1$ clears Cassini solar conjunction ($B_0 \le 18.1$ Shapiro, $B_0 \le 498.3$ Doppler) and GW170817 ($B_0 \le 2.76$ Solar-circle, $B_0 \le 86.6$ halo path) while defining a conditional $Z$-dressed Earth–satellite closed-loop synchronization holonomy $|H_{\rm resid}| = 2.54\times 10^{-20}\ \mathrm{s}$ on the 2,000 km / $60^\circ$ reference loop ($1.27\times 10^{-20}\ \mathrm{s}$ single-orientation; algebraic-depth-proxy diagnostic $7.32\times 10^{-20}\ \mathrm{s}$, or $3.66\times 10^{-20}\ \mathrm{s}$ single-orientation) and $|H_{\rm resid}| = 1.13\times 10^{-20}$ to $9.80\times 10^{-20}\ \mathrm{s}$ ($4.13\times 10^{-20}$ to $3.38\times 10^{-19}$ fractional) across the proposed 20,000 km MEO $1{,}000\text{--}3{,}000\ \mathrm{km}$ triangles (versus $|H_{\rm resid}| \le 3.39\times 10^{-18}$ to $2.99\times 10^{-17}\ \mathrm{s}$ under the undressed Cassini ceiling).
+Discriminating observables—specifically loop asymmetries, spatial correlations, and proximity-regime screening transitions—are proposed, together with experimental configurations capable of resolving the underdetermination. Under Paper 0's unified local covariant $\sigma = 1$ Causal Area Reciprocity closure (which enforces exact Tolman-charge equality for compact stars so binary-pulsar dipole and triple-system Strong Equivalence Principle bounds pass by $54.7\times$ to $9.15\times 10⁹\times$), even the minimal zero-parameter $B_{\rm eff} = 0$ reciprocal geometry already generates an irreducible CMB-dipole-locked closed-loop synchronization holonomy floor $|H_{\rm resid}^{(B=0)}| = 3.83\times 10^{-21}\ \mathrm{s}$ on the 2,000 km / $60^\circ$ reference loop and $5.08\times 10^{-21}$ to $1.51\times 10^{-20}\ \mathrm{s}$ across the proposed 20,000 km MEO $1{,}000\text{--}3{,}000\ \mathrm{km}$ triangles ($3.17\times 10^{-20}\ \mathrm{s}$ at $60^\circ$). Combined with the kinetically dressed chronometric disformal normalization anchored to the derived cosmic-drift scale $\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91\ \mathrm{meV}$ ($Z(\xi) = 1 + k\sqrt{\xi} + 2\xi$), the canonical unit coefficient $B_0 = +1$ clears Cassini solar conjunction ($B_0 \le 18.1$ Shapiro, $B_0 \le 498.3$ Doppler) and GW170817 ($B_0 \le 2.76$ Solar-circle, $B_0 \le 86.6$ halo path) while adding an independent solar-gradient-locked Earth–satellite closed-loop synchronization holonomy $|H_{\rm resid}| = 2.54\times 10^{-20}\ \mathrm{s}$ on the 2,000 km / $60^\circ$ reference loop ($1.27\times 10^{-20}\ \mathrm{s}$ single-orientation; algebraic-depth-proxy diagnostic $7.32\times 10^{-20}\ \mathrm{s}$, or $3.66\times 10^{-20}\ \mathrm{s}$ single-orientation) and $|H_{\rm resid}| = 1.13\times 10^{-20}$ to $9.80\times 10^{-20}\ \mathrm{s}$ ($4.13\times 10^{-20}$ to $3.38\times 10^{-19}$ fractional) across the proposed 20,000 km MEO $1{,}000\text{--}3{,}000\ \mathrm{km}$ triangles (versus $|H_{\rm resid}| \le 3.39\times 10^{-18}$ to $2.99\times 10^{-17}\ \mathrm{s}$ under the undressed Cassini ceiling).
 
 Paper 16 separately reports an artifact-separated, single-sightline phase-closure detection; it does not claim continuous nanosecond proper-time circulation, exact $\pi$ quantization, or multi-sightline replication, and its injection-calibrated transfer efficiency and independent replication remain open. Direction-reversed $\mathrm{CW} - \mathrm{CCW}$ MEO triangle holonomy tests at $10^{-18}\text{--}10^{-20}$ fractional precision directly probe this canonical kinetically dressed regime alongside interplanetary closed-loop timing, altitude-varying optical clock networks, and matter-wave interferometry.
 
@@ -53,7 +53,7 @@ The current findings, numerical results and comparison assumptions are reported 
 | **Paper 11** | [TEP-H0](https://github.com/matthewsmawfield/TEP-H0) | The Cepheid Bias: Resolving the Hubble Tension | [10.5281/zenodo.18209702](https://doi.org/10.5281/zenodo.18209702) |
 | **Paper 12** | [TEP-JWST](https://github.com/matthewsmawfield/TEP-JWST) | Temporal Equivalence Principle: A Unified Resolution to the JWST High-Redshift Anomalies | [10.5281/zenodo.19000827](https://doi.org/10.5281/zenodo.19000827) |
 | **Paper 13** | [TEP-WB](https://github.com/matthewsmawfield/TEP-WB) | Temporal Equivalence Principle: Temporal Shear Recovery in Gaia DR3 Wide Binaries | [10.5281/zenodo.19102061](https://doi.org/10.5281/zenodo.19102061) |
-| **Paper 15** | [TEP-EFA](https://github.com/matthewsmawfield/TEP-EFA) | Temporal Equivalence Principle: Temporal Shear in the Earth Flyby Anomaly | [10.5281/zenodo.19454862](https://doi.org/10.5281/zenodo.19454862) |
+| **Paper 15** | [TEP-EFA](https://github.com/matthewsmawfield/TEP-EFA) | Temporal Equivalence Principle: Clock-Sector Response in the Earth Flyby Anomaly | [10.5281/zenodo.19454862](https://doi.org/10.5281/zenodo.19454862) |
 | **Paper 16** | [TEP-J0437](https://github.com/matthewsmawfield/TEP-J0437) | Synchronization Holonomy in Pulsar Scintillation | [10.5281/zenodo.19454619](https://doi.org/10.5281/zenodo.19454619) |
 | **Paper 17** | [TEP-LLR](https://github.com/matthewsmawfield/TEP-LLR) | Lunar Laser Ranging and the Nordtvedt Effect | [10.5281/zenodo.19446028](https://doi.org/10.5281/zenodo.19446028) |
 
@@ -100,7 +100,7 @@ TEP-EXP/
 │   ├── public/                     # Static assets
 │   └── figures/                    # Generated plots
 ├── manuscripts/                    # Related manuscripts (PDF)
-├── A9-TEP-EXP-v0.11-Istanbul.md      # Generated manuscript (built from site/components)
+├── A9-TEP-EXP-v0.12-Istanbul.md      # Generated manuscript (built from site/components)
 └── VERSION.json                    # Version metadata
 ```
 
@@ -112,7 +112,7 @@ npm install
 npm run build
 ```
 
-The built site will be in `site/dist/`. The build also regenerates `A9-TEP-EXP-v0.11-Istanbul.md` at the repository root.
+The built site will be in `site/dist/`. The build also regenerates `A9-TEP-EXP-v0.12-Istanbul.md` at the repository root.
 
 ## Citation
 
@@ -123,7 +123,7 @@ The built site will be in `site/dist/`. The build also regenerates `A9-TEP-EXP-v
   year         = {2025},
   doi          = {10.5281/zenodo.18109760},
   url          = {https://doi.org/10.5281/zenodo.18109760},
-  note         = {Preprint, Version 0.11 (Istanbul)}
+  note         = {Preprint, Version 0.12 (Istanbul)}
 }
 ```
 

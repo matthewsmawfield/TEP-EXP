@@ -6,9 +6,9 @@
  (1960) to the multi-messenger observations of GW170817 (2017), a century of
  experiments has confirmed GR's predictions with high precision.
  Modern optical lattice clocks achieve fractional frequency comparisons at
- the 10<sup>−18</sup> level and below, detecting gravitational time dilation
+ the $10^{-18}$ level and below, detecting gravitational time dilation
  across millimeter height differences. The Cassini spacecraft measured the
- Shapiro delay to constrain the PPN parameter γ to within 2 × 10<sup>−5</sup>
+ Shapiro delay to constrain the PPN parameter γ to within $2 \times 10^{-5}$
  of unity. The Global Positioning System, which incorporates relativistic
  corrections as a matter of routine engineering, is often cited as the most
  practical demonstration that "GR works."
@@ -96,7 +96,7 @@
  <td>GW170817 (multi-messenger)</td>
  <td>2017</td>
  <td>few × 10⁻¹⁵ (under standard emission-time assumptions)</td>
- <td>c<sub>γ</sub> = c<sub>g</sub></td>
+ <td>$c_\gamma = c_g$</td>
  </tr>
  <tr>
  <td>Optical clocks (JILA)</td>
@@ -195,12 +195,12 @@
 <div class="key-concept">
  <h4>Formal Definition</h4>
  <p>
- Sector map: The conformal factor A(φ) governs clock
- rates and spatial correlation structure; the disformal factor B(φ)
- governs light-cone tilts and residual holonomy. GW170817 primarily
- constrains photon–graviton differential propagation and hence disformal
+ Sector map: The conformal-reciprocal factors $(A_{\rm loc}, A_{\rm sp})$ govern clock
+ rates, spatial correlation structure, reciprocal optical lensing, and a zero-free-parameter kinematic-reciprocal holonomy floor along $U_\mu$ at $B_{\rm eff}=0$ (driven by Earth's CMB-dipole velocity across Earth's screened radial gradient; Paper 0, §6), while the derivative-disformal factor $B(\phi)$
+ governs differential light-cone tilts and solar-gradient-locked residual holonomy. GW170817 primarily
+ constrains photon–graviton differential propagation and hence derivative-disformal
  cone tilt. It does not directly constrain common-mode conformal clock-rate
- structure along a shared path, although conformal scalar sectors remain
+ structure or shared-cone reciprocal optics ($c_{\rm GW}\equiv c_\gamma$) along a shared path, although conformal scalar sectors remain
  indirectly constrained by PPN, equivalence-principle, source-screening,
  and clock-comparison tests.
  </p>
@@ -279,14 +279,14 @@
  correlation length.
  </li>
  <li>
- A convention-independent residual synchronization holonomy H<sub>resid</sub>
+ A convention-independent residual synchronization holonomy $H_{\rm resid}$
  can be defined for direction-reversing, one-way closed loops after
  subtracting modeled GR loop effects.
  </li>
  <li>
  Light and gravitational-wave propagation remain consistent with existing
  constraints: shared-cone Causal Area Reciprocity ($F_{\rm TT}=A_{\rm loc}^2/A_{\rm sp}$) aligns photon and graviton cones ($c_{\rm GW}=c_\gamma$) while enforcing linear $\gamma_{\rm PPN}=1$ in the screened Solar System, and any disformal
- cone tilt is bounded below the 10<sup>−15</sup> level.
+ cone tilt is bounded below the $10^{-15}$ level.
  </li>
  <li>
  In high-acceleration environments (enclosed $M/r^2 \gtrsim g_t/G$), the
@@ -332,7 +332,7 @@
  <td>λ = 1,000–10,000 km</td>
  <td>
  Suggested in exploratory GNSS analyses (order
- 10<sup>3</sup>–10<sup>4</sup> km scale) within the TEP
+ $10^3\text{–}10^4$ km scale) within the TEP
  program; requires independent, blinded replication using raw
  data
  </td>
@@ -356,9 +356,9 @@
  </td>
  </tr>
  <tr>
- <td>Residual holonomy H<sub>resid</sub></td>
+ <td>Residual holonomy $H_{\rm resid}$</td>
  <td>0</td>
- <td>0 if B = 0 (conformal-only); ≠ 0 possible if B ≠ 0 (MEO Triangle). <em>Note: GW170817 constrains the realized differential cone deformation, schematically D|∇φ|² = (B/A²)|∇φ|², along the observed astrophysical propagation path.</em></td>
+ <td>0 in the isotropic-conformal shorthand ($\sigma = -1$, $B = 0$) or comoving with $U_\mu$; on canonical $\sigma = 1$ even at $B_{\rm eff} = 0$, a zero-parameter sidereal kinematic-reciprocal floor ($|H_{\rm resid}| = 3.83 \times 10^{-21}$ s reference; $5.08 \times 10^{-21}\text{–}1.51 \times 10^{-20}$ s across 1,000–3,000 km equilateral MEO loops, reaching $3.17 \times 10^{-20}$ s at the $60^\circ$-inclined upper MEO geometry), plus $1.13 \times 10^{-20}\text{–}9.80 \times 10^{-20}$ s solar-diurnal disformal signal at $Z$-dressed $B_0 = +1$. <em>Note: GW170817 constrains the realized differential cone deformation, schematically $D|\nabla\phi|^2 = (B/A^2)|\nabla\phi|^2$, along the observed astrophysical propagation path.</em></td>
  <td>Untested (requires one-way closed loops)</td>
  </tr>
  <tr>
@@ -377,8 +377,9 @@
  </table>
  <p>
  Critical note: The first three observables target conformal-sector
- structure associated with A(φ), while the holonomy test targets
- disformal structure associated with B(φ). The core argument of this
+ structure associated with A(φ), while the holonomy test targets both
+ the canonical $\sigma = 1$ kinematic-reciprocal sidereal floor at $B_{\rm eff} = 0$
+ and the orthogonal solar-diurnal disformal channel at $B_{\rm eff} \neq 0$. The core argument of this
  paper concerns measurement geometry and does not assume that any
  specific GNSS-reported numerical value is correct.
  </p>
